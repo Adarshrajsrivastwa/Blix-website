@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { sendContactLead } from '../lib/contactLead.js'
 
 const info = [
   {
@@ -25,6 +26,8 @@ const info = [
 
 export default function Contact() {
   const [sent, setSent] = useState(false)
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState('')
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -38,9 +41,19 @@ export default function Contact() {
     setFormData((prev) => ({ ...prev, [name]: value }))
   }
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault()
-    setSent(true)
+    setSending(true)
+    setError('')
+    try {
+      await sendContactLead(formData, 'main contact form')
+      setSent(true)
+      setFormData({ name: '', email: '', phone: '', website: '', message: '' })
+    } catch (submitError) {
+      setError(submitError.message || 'We could not submit your message. Please try again.')
+    } finally {
+      setSending(false)
+    }
   }
 
   return (
@@ -68,7 +81,7 @@ export default function Contact() {
               ))}
             </div>
           </div>
-          <form onSubmit={handleSubmit} noValidate className="reveal-right">
+          <form onSubmit={handleSubmit} className="reveal-right">
             <div className="contact-home-form-head full">
               <span>Start a conversation</span>
               <h3>Tell us about your project</h3>
@@ -119,13 +132,15 @@ export default function Contact() {
             <button
               type="submit"
               className="btn btn-pink"
+              disabled={sending}
               style={{ gridColumn: '1 / -1', justifySelf: 'start', cursor: 'pointer' }}
             >
-              Submit
+              {sending ? 'Sending…' : 'Submit'}
             </button>
             <p className={`ok-msg full${sent ? ' show' : ''}`} role="status">
               Thanks! We've received your message and will reply within one working day.
             </p>
+            {error && <p className="full" role="alert" style={{ color: '#b42318', marginTop: 8 }}>{error}</p>}
           </form>
         </div>
         <div className="contact-map-wrap reveal">

@@ -1,9 +1,12 @@
 import { useEffect, useState } from 'react'
+import { sendContactLead } from '../lib/contactLead.js'
 
 const whatsappNumber = '918448983343'
 
 export default function FloatingContact() {
   const [open, setOpen] = useState(false)
+  const [submitting, setSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState('')
 
   // Auto popup after 5 seconds on site
   useEffect(() => {
@@ -27,18 +30,36 @@ export default function FloatingContact() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [open])
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault()
     const data = new FormData(event.currentTarget)
+    const details = {
+      name: data.get('name'),
+      phone: data.get('phone'),
+      email: data.get('email'),
+      message: data.get('message'),
+    }
     const message = [
       `*New Inquiry via Blix Website*`,
-      `*Name:* ${data.get('name')}`,
-      `*Phone:* ${data.get('phone') || 'Not provided'}`,
-      `*Email:* ${data.get('email')}`,
-      `*Requirement:* ${data.get('message')}`,
+      `*Name:* ${details.name}`,
+      `*Phone:* ${details.phone || 'Not provided'}`,
+      `*Email:* ${details.email}`,
+      `*Requirement:* ${details.message}`,
     ].join('\n')
-    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer')
-    setOpen(false)
+    const chatWindow = window.open('about:blank', '_blank')
+    if (chatWindow) chatWindow.opener = null
+    setSubmitting(true)
+    setSubmitError('')
+    try {
+      await sendContactLead(details, 'floating contact form')
+      if (chatWindow) chatWindow.location.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
+      setOpen(false)
+    } catch (error) {
+      if (chatWindow) chatWindow.close()
+      setSubmitError(error.message || 'We could not submit your inquiry. Please try again.')
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   return (
@@ -84,7 +105,8 @@ export default function FloatingContact() {
                 <label>Email Address *<input name="email" type="email" placeholder="name@company.com" autoComplete="email" required /></label>
               </div>
               <label>How Can We Help You? *<textarea name="message" rows="3" placeholder="Tell us about your project or marketing goals..." required /></label>
-              <button className="btn btn-pink" type="submit">Submit &amp; Chat on WhatsApp →</button>
+              {submitError && <p className="floating-contact-error" role="alert">{submitError}</p>}
+              <button className="btn btn-pink" type="submit" disabled={submitting}>{submitting ? 'Sending…' : 'Submit & Chat on WhatsApp →'}</button>
             </form>
           </section>
         </div>

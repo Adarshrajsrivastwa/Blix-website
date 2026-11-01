@@ -5967,3 +5967,10 @@ main#top.service-detail-page .sd-card{background:#f3f4fa!important;color:#172033
 main#top.service-detail-page .sd-card h3{color:#2e3191!important}
 main#top.service-detail-page .sd-card p{color:#596477}
 main#top.service-detail-page .sd-card .btn{background:#ed1688;color:#fff}
+.blog-category-link{color:#ed1688;text-decoration:none}.blog-category-link:hover{color:#c90d70;text-decoration:underline}.blog-body h3>a{color:inherit;text-decoration:none}.blog-body h3>a:hover{color:#ed1688}
+/* Pink link treatment across the services hub and service detail pages. */
+main#top.services-page a:not(.btn),main#top.service-detail-page a:not(.btn),main#top.dm-redesign a:not(.btn):not(.dm-new-cta-link){color:#ed1688}
+main#top.services-page .tile h3,main#top.services-page .tile .go{color:#ed1688!important}
+main#top.service-detail-page .bc a,main#top.service-detail-page .sd-main a,main#top.service-detail-page .sd-card a:not(.btn){color:#ed1688!important}
+main#top.dm-redesign .dm-new-cta-link{background:#fff;color:#ed1688;border:1px solid #ed1688}
+main#top.services-page a:not(.btn):hover,main#top.service-detail-page a:not(.btn):hover,main#top.dm-redesign a:not(.btn):not(.dm-new-cta-link):hover{color:#c90d70}

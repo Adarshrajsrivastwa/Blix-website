@@ -1,16 +1,17 @@
-import { useState } from 'react'
 import SEO from '../components/SEO.jsx'
 
 export const posts = [
   {
     tag: 'PPC Advertising',
-    image: '/blog-ppc-management.jpg',
+    categoryUrl: 'https://blixtechnologies.com/blog/category/ppc-advertising/',
+    href: 'https://blixtechnologies.com/blog/ppc-management-services/',
+    image: 'https://blixtechnologies.com/wp-content/uploads/2026/10/PPC-Management-Services-400x250.webp',
     imageAlt: 'PPC management services and campaign planning',
     date: 'Oct 28, 2026',
     published: '2026-10-28',
     read: '6 min',
     title: 'PPC Management Services: How to Choose the Right Agency',
-    text: 'Quick Answer: Hiring a professional or agency to design, manage, and enhance your pay-per-click campaigns can help you reach the right audience and get more from your ad budget.',
+    text: 'Quick Answer: Hiring a professional or agency to design, manage, and enhance your pay-per-click campaigns can help you get more from your advertising investment.',
   },
   {
     tag: 'AEO, GEO, SEO',
@@ -34,13 +35,15 @@ export const posts = [
   },
   {
     tag: 'SEO',
-    image: '/blog-technical-seo.jpg',
+    categoryUrl: 'https://blixtechnologies.com/blog/category/seo/',
+    href: 'https://blixtechnologies.com/blog/what-is-technical-seo/',
+    image: 'https://blixtechnologies.com/wp-content/uploads/2026/09/Technical-SEO-400x250.jpeg',
     imageAlt: 'Technical SEO guide for 2026',
     date: 'Sep 8, 2026',
     published: '2026-09-08',
     read: '8 min',
     title: 'What Is Technical SEO? The Complete Guide for 2026',
-    text: 'Quick Answer: Technical SEO is the process of fixing a website’s behind-the-scenes elements so search engines can crawl, understand, and index it properly.',
+    text: 'Quick Answer: Technical SEO improves a website’s behind-the-scenes elements so search engines can crawl, understand, and index it properly.',
   },
   {
     tag: 'Digital Marketing',
@@ -64,7 +67,9 @@ export const posts = [
   },
   {
     tag: 'Online Reputation Management',
-    image: '/blog-online-reputation.jpg',
+    categoryUrl: 'https://blixtechnologies.com/blog/category/online-reputation-management/',
+    href: 'https://blixtechnologies.com/blog/online-reputation-management/',
+    image: 'https://blixtechnologies.com/wp-content/uploads/2026/08/Online-Reputation-Management-400x250.webp',
     imageAlt: 'Online reputation management guide',
     date: 'Aug 19, 2026',
     published: '2026-08-19',
@@ -94,7 +99,9 @@ export const posts = [
   },
   {
     tag: 'Website Development',
-    image: '/blog-web-development.jpg',
+    categoryUrl: 'https://blixtechnologies.com/blog/category/website-development/',
+    href: 'https://blixtechnologies.com/blog/web-development-services/',
+    image: 'https://blixtechnologies.com/wp-content/uploads/2026/08/Web-devlopment-service-400x250.webp',
     imageAlt: 'Web development services in India',
     date: 'Aug 5, 2026',
     published: '2026-08-05',
@@ -104,12 +111,19 @@ export const posts = [
   },
 ]
 
-const tags = [...new Set(posts.map((post) => post.tag))]
+const latestPostOrder = [
+  'PPC Management Services: How to Choose the Right Agency',
+  'What Is Technical SEO? The Complete Guide for 2026',
+  'Online Reputation Management: The Complete Guide to Protecting and Growing Your Brand Online',
+  'Web Development Services in India: Build a Fast, Secure & SEO-Friendly Website',
+]
+posts.sort((a, b) => {
+  const indexA = latestPostOrder.indexOf(a.title)
+  const indexB = latestPostOrder.indexOf(b.title)
+  return (indexA < 0 ? latestPostOrder.length : indexA) - (indexB < 0 ? latestPostOrder.length : indexB)
+})
 
 export default function BlogPage() {
-  const [activeTag, setActiveTag] = useState('')
-  const filteredPosts = activeTag ? posts.filter((post) => post.tag === activeTag) : posts
-
   const blogLd = [
     {
       id: 'blog',
@@ -135,38 +149,25 @@ export default function BlogPage() {
   return (
     <main id="top">
       <SEO
-        title="Blog | Digital Marketing, SEO, PPC & App Development Guides"
-        description="Explore Blix Technologies guides on PPC management, Google AI Overviews, social media marketing, technical SEO, app development, online reputation, and web development."
+        title="Explore Blix Technologies Blogs | PPC, SEO & Web Development"
+        description="Explore the latest Blix Technologies blogs on PPC management, technical SEO, online reputation management, web development, and digital growth."
         keywords="PPC management, Google AI Overviews, social media marketing, technical SEO, digital marketing guide, Android app development, online reputation management, web development"
         jsonLd={blogLd}
       />
       <section className="sd-head">
         <div className="wrap" style={{ textAlign: 'center' }}>
           <span className="kicker reveal-blur">Blix blog</span>
-          <h1 className="reveal" style={{ maxWidth: '16em', margin: '0 auto' }}>Digital Marketing &amp; Development Guides</h1>
+          <h1 className="reveal" style={{ maxWidth: '16em', margin: '0 auto' }}>Explore Blix Technologies Blogs</h1>
           <p className="about-lead reveal" style={{ maxWidth: '40em', margin: '18px auto 0' }}>
-            Explore practical guides to PPC, SEO, social media, app development, online reputation, and building a stronger digital presence.
+            Explore practical insights on PPC, SEO, online reputation, web development, and building a stronger digital presence.
           </p>
-          <div className="tag-cloud reveal-stagger" role="group" aria-label="Filter articles by topic">
-            {tags.map((tag) => (
-              <button
-                key={tag}
-                type="button"
-                className={`tag-chip reveal${activeTag === tag ? ' active' : ''}`}
-                aria-pressed={activeTag === tag}
-                onClick={() => setActiveTag((currentTag) => currentTag === tag ? '' : tag)}
-              >
-                {tag}
-              </button>
-            ))}
-          </div>
         </div>
       </section>
 
       <section className="sd-body" style={{ paddingTop: 40 }}>
         <div className="wrap">
           <div className="blog-grid reveal-stagger">
-            {filteredPosts.map((p) => (
+            {posts.map((p) => (
               <article key={p.title} className="blog-card reveal" data-vi="up" data-vi-speed="15">
                 <div className="blog-img">
                   {p.image && <img className="blog-photo" src={p.image} alt={p.imageAlt} loading="lazy" decoding="async" />}
@@ -176,17 +177,16 @@ export default function BlogPage() {
                   <div className="blog-meta">
                     <span><b>{p.date}</b></span>
                     <span>·</span>
+                    {p.categoryUrl ? <a className="blog-category-link" href={p.categoryUrl}>{p.tag}</a> : <span>{p.tag}</span>}
+                    <span>·</span>
                     <span>{p.read} read</span>
                   </div>
-                  <h3>{p.title}</h3>
+                  <h3><a href={p.href || '#top'}>{p.title}</a></h3>
                   <p>{p.text}</p>
-                  <a className="blog-read" href="#top">Read article →</a>
+                  <a className="blog-read" href={p.href || '#top'}>Read more →</a>
                 </div>
               </article>
             ))}
-            {filteredPosts.length === 0 && (
-              <p className="blog-empty" role="status">No articles in {activeTag} yet. Choose another topic to keep browsing.</p>
-            )}
           </div>
         </div>
       </section>
