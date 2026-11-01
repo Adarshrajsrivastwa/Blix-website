@@ -27,7 +27,7 @@ export default function SocialMediaPage() {
             <span className="dm-new-eyebrow"><i /> Social media marketing · Noida, India</span>
             <h1>Grow your audience. <span>Expand your reach.</span></h1>
             <p>Build a social presence that brings your brand closer to customers and turns attention into lasting relationships.</p>
-            <Link className="dm-pink-link" to="/#contact">Plan your social strategy <span aria-hidden="true">↗</span></Link>
+            <Link className="dm-pink-link" to="#contact">Plan your social strategy <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image social-hero-image">
             <img src="/studio-session.png" alt="Creative team collaborating on social media content" fetchPriority="high" />
@@ -58,7 +58,7 @@ export default function SocialMediaPage() {
       <section className="dm-new-services social-services" id="social-services">
         <div className="wrap">
           <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our social media services</span><h2>From the first post<br /><span>to lasting growth.</span></h2></div><p>Hire a dedicated social media team to plan, create, and manage campaigns with your goals in view.</p></div>
-          <div className="dm-new-service-grid">{services.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
+          <div className="dm-new-service-grid">{services.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
         </div>
       </section>
 
@@ -76,7 +76,7 @@ export default function SocialMediaPage() {
         </div>
       </section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Let’s get your project moving</span><h2>Make social media work harder for your business.</h2><p>Tell us what you want to achieve. Our team will help shape a social media plan to reach the right people and grow your brand.</p></div><Link className="dm-new-cta-link" to="/#contact">Request a proposal <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Let’s get your project moving</span><h2>Make social media work harder for your business.</h2><p>Tell us what you want to achieve. Our team will help shape a social media plan to reach the right people and grow your brand.</p></div><Link className="dm-new-cta-link" to="#contact">Request a proposal <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

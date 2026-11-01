@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import SEO from '../components/SEO.jsx'
 
 const cases = [
@@ -83,7 +83,7 @@ export default function CaseStudyPage() {
                 </div>
                 <h3>{c.title}</h3>
                 <p>{c.desc}</p>
-                <Link to="/#contact" className="cs-read-btn">
+                <Link to="#contact" className="cs-read-btn">
                   Talk to us about this <span aria-hidden="true">rarr;</span>
                 </Link>
               </article>
@@ -95,7 +95,7 @@ export default function CaseStudyPage() {
               <span className="kicker">YOUR BRAND NEXT?</span>
               <h2>Let us create your success story.</h2>
               <p>Tell us about your business and what you want to achieve. Our team will come back with a plan.</p>
-              <Link to="/#contact" className="btn btn-pink">Get a Free Consultation</Link>
+              <Link to="#contact" className="btn btn-pink">Get a Free Consultation</Link>
             </div>
           </div>
         </div>

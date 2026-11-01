@@ -16,7 +16,7 @@ export default function LatestBlog() {
           {posts.slice(0, 3).map((post) => (
             <article key={post.title} className="blog-card reveal">
               <div className="blog-img">
-                {post.image && <img className="blog-photo" src={post.image} alt="" loading="lazy" decoding="async" />}
+                {post.image && <img className="blog-photo" src={post.image} alt={post.imageAlt || post.title} loading="lazy" decoding="async" />}
                 {!post.image && <div className="blog-ic">{post.icon}</div>}
               </div>
               <div className="blog-body">

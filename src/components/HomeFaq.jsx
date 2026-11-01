@@ -23,18 +23,18 @@ const faqs = [
   },
 ]
 
-export default function HomeFaq() {
+export default function HomeFaq({ items = faqs, title = 'Frequently asked questions', description = 'Quick answers about our services, process, and getting started.', contactHref = '#contact' } = {}) {
   const [open, setOpen] = useState(0)
 
   return (
     <section className="home-faq" aria-labelledby="home-faq-title">
       <div className="wrap">
         <div className="home-faq-head">
-          <h2 className="h2" id="home-faq-title">Frequently asked questions</h2>
-          <p>Quick answers about our services, process, and getting started.</p>
+          <h2 className="h2" id="home-faq-title">{title}</h2>
+          <p>{description}</p>
         </div>
         <div className="faq-grid">
-          {faqs.map(({ q, a }, i) => {
+          {items.map(({ q, a }, i) => {
             const answerId = `home-faq-answer-${i}`
             const isOpen = open === i
             return (
@@ -53,7 +53,7 @@ export default function HomeFaq() {
             )
           })}
         </div>
-        <p className="home-faq-contact">Still have a question? <a href="#contact">Talk to our team <span aria-hidden="true">→</span></a></p>
+        <p className="home-faq-contact">Still have a question? <a href={contactHref}>Talk to our team <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
   )

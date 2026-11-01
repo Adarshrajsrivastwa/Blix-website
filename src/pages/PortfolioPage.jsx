@@ -58,7 +58,7 @@ export default function PortfolioPage() {
               </article>
             ))}
           </div>
-          <div className="portfolio-bottom-cta reveal"><div><span className="kicker">HAVE A PROJECT IN MIND?</span><h2>Let’s make something<br />worth showing.</h2></div><Link to="/#contact" className="btn">Start a conversation <span aria-hidden="true">↗</span></Link></div>
+          <div className="portfolio-bottom-cta reveal"><div><span className="kicker">HAVE A PROJECT IN MIND?</span><h2>Let’s make something<br />worth showing.</h2></div><Link to="#contact" className="btn">Start a conversation <span aria-hidden="true">↗</span></Link></div>
         </div>
       </section>
     </main>

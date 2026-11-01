@@ -39,7 +39,7 @@ export default function SEOPage() {
             <span className="dm-new-eyebrow"><i /> SEO services · Noida, India</span>
             <h1>SEO that understands <span>your business.</span></h1>
             <p>Improve your visibility, reach the right audience, and turn more relevant searches into meaningful inquiries.</p>
-            <Link className="dm-pink-link" to="/#contact">Talk with an SEO specialist <span aria-hidden="true">↗</span></Link>
+            <Link className="dm-pink-link" to="#contact">Talk with an SEO specialist <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image seo-hero-image">
             <img src="/blog-technical-seo.jpg" alt="Search performance and technical SEO analysis" fetchPriority="high" />
@@ -74,7 +74,7 @@ export default function SEOPage() {
       <section className="dm-new-services seo-services" id="seo-services">
         <div className="wrap">
           <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO services</span><h2>Improve rankings.<br /><span>Get discovered.</span></h2></div><p>A connected mix of research, technical improvements, content, and authority building—prioritized for your business.</p></div>
-          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
+          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
         </div>
       </section>
 
@@ -89,7 +89,7 @@ export default function SEOPage() {
         <div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO process</span><h2>Research. Improve.<br /><span>Keep growing.</span></h2></div><p>Clear stages make it easier to see what we are working on, what we are learning, and what comes next.</p></div><div className="seo-steps">{steps.map(([number, title, text]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div></div>
       </section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to increase organic visibility?</span><h2>Let’s help the right customers find you.</h2><p>Connect with our SEO team for a free consultation and a strategy focused on your audience, website, and goals.</p></div><Link className="dm-new-cta-link" to="/#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to increase organic visibility?</span><h2>Let’s help the right customers find you.</h2><p>Connect with our SEO team for a free consultation and a strategy focused on your audience, website, and goals.</p></div><Link className="dm-new-cta-link" to="#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

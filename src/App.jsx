@@ -16,10 +16,13 @@ import PersonalBrandingPage from './pages/PersonalBrandingPage.jsx'
 import WebDevelopmentPage from './pages/WebDevelopmentPage.jsx'
 import MobileAppPage from './pages/MobileAppPage.jsx'
 import SoftwareDevelopmentPage from './pages/SoftwareDevelopmentPage.jsx'
+import RealEstateMarketingPage from './pages/RealEstateMarketingPage.jsx'
 import BlogPage from './pages/BlogPage.jsx'
 import PortfolioPage from './pages/PortfolioPage.jsx'
 import CaseStudyPage from './pages/CaseStudyPage.jsx'
 import FloatingContact from './components/FloatingContact.jsx'
+import PageEndcap from './components/PageEndcap.jsx'
+import OnlineReputationPage from './pages/OnlineReputationPage.jsx'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -173,6 +176,10 @@ export default function App() {
         <Route path="/services/web-development" element={<WebDevelopmentPage />} />
         <Route path="/services/app-development" element={<MobileAppPage />} />
         <Route path="/services/software-development" element={<SoftwareDevelopmentPage />} />
+        <Route path="/services/real-estate-marketing" element={<RealEstateMarketingPage />} />
+        <Route path="/online-reputation-management" element={<OnlineReputationPage />} />
+        <Route path="/services/orm" element={<Navigate to="/online-reputation-management/" replace />} />
+        <Route path="/services/online-reputation-management" element={<Navigate to="/online-reputation-management/" replace />} />
         <Route path="/services/:slug" element={<ServiceDetail />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/portfolio" element={<PortfolioPage />} />
@@ -180,6 +187,7 @@ export default function App() {
         <Route path="/academy" element={<AcademyPage />} />
         <Route path="/contact" element={<Navigate to="/#contact" replace />} />
       </Routes>
+      <PageEndcap />
       <Footer />
     </>
   )

@@ -57,9 +57,10 @@ export default function SEO({
   ogType = 'website',
   jsonLd = [],
   noindex = false,
+  canonicalUrl,
 }) {
   const { pathname } = useLocation()
-  const canonical = `${SITE_URL}${pathname === '/' ? '' : pathname}`
+  const canonical = canonicalUrl || `${SITE_URL}${pathname === '/' ? '' : pathname}`
   const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | AI Digital Marketing Agency in Noida`
   const finalDesc =
     description ||

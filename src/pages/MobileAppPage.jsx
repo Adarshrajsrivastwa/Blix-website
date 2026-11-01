@@ -32,7 +32,7 @@ export default function MobileAppPage() {
             <span className="dm-new-eyebrow"><i /> Mobile app development · Noida, India</span>
             <h1>Bring your ideas to life with <span>apps people love.</span></h1>
             <p>We create intuitive mobile apps that improve engagement, streamline digital experiences, and help your business grow.</p>
-            <Link className="dm-pink-link" to="/#contact">Discuss your app idea <span aria-hidden="true">↗</span></Link>
+            <Link className="dm-pink-link" to="#contact">Discuss your app idea <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image mobile-app-hero-image"><img src="/blog-mobile-app-noida.jpg" alt="Mobile app interface displayed on a smartphone" fetchPriority="high" /><div className="mobile-app-hero-card"><span>IDEA · DESIGN · DEVELOPMENT</span><b>One tap closer<br />to what’s next.</b></div></div>
         </div>
@@ -45,11 +45,11 @@ export default function MobileAppPage() {
 
       <section className="dm-new-services mobile-app-services"><div className="wrap">
         <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our mobile app development services</span><h2>From first sketch<br /><span>to app store.</span></h2></div><p>End-to-end app development tailored to your business—from product design and engineering to testing, launch, and ongoing support.</p></div>
-        <div className="dm-new-service-grid">{appServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
+        <div className="dm-new-service-grid">{appServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
       </div></section>
 
       <section className="mobile-app-why"><div className="wrap mobile-app-why-grid">
-        <div className="dm-new-copy"><span className="dm-new-eyebrow">Why partner with Blix Technologies?</span><h2>A complete team for your app journey.</h2><p>We turn ideas into high-quality mobile apps aligned with your goals. Our collaborative process combines intuitive user experience, scalable engineering, and clear delivery from the first conversation through post-launch support.</p></div>
+        <div className="mobile-app-why-heading"><span className="dm-new-eyebrow">Why partner with Blix Technologies?</span><h2>A complete team for your app journey.</h2><p>We turn ideas into high-quality mobile apps aligned with your goals. Our collaborative process combines intuitive user experience, scalable engineering, and clear delivery from the first conversation through post-launch support.</p></div>
         <div className="mobile-app-strengths">{strengths.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
       </div></section>
 
@@ -57,7 +57,7 @@ export default function MobileAppPage() {
 
       <section className="mobile-app-local"><div className="wrap mobile-app-local-grid"><div className="mobile-app-local-image"><img src="/about-strategy-meeting.png" alt="Blix team discussing a mobile app project" loading="lazy" /></div><div className="dm-new-copy"><span className="dm-new-eyebrow">Mobile app development in Noida</span><h2>Local insight. A world of possibility.</h2><p>We understand the needs of local businesses and the expectations of users across wider markets. Our team creates apps that balance innovation with practical functionality and cost-conscious planning.</p><p>Whether you’re a startup or an established company, we design user-friendly, performance-focused mobile solutions to strengthen engagement and support lasting growth.</p></div></div></section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to bring your app idea to life?</span><h2>Let’s build a mobile experience that moves your business forward.</h2><p>Talk with our app development specialists for a free consultation and a custom plan for your product.</p></div><Link className="dm-new-cta-link" to="/#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to bring your app idea to life?</span><h2>Let’s build a mobile experience that moves your business forward.</h2><p>Talk with our app development specialists for a free consultation and a custom plan for your product.</p></div><Link className="dm-new-cta-link" to="#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

@@ -24,7 +24,7 @@ const info = [
   },
 ]
 
-export default function Contact() {
+export default function Contact({ compact = false } = {}) {
   const [sent, setSent] = useState(false)
   const [sending, setSending] = useState(false)
   const [error, setError] = useState('')
@@ -57,14 +57,14 @@ export default function Contact() {
   }
 
   return (
-    <section className="contact" id="contact">
+    <section className={`contact${compact ? ' contact-compact' : ''}`} id="contact">
       <div className="wrap">
         <div className="contact-home-head reveal">
-          <h2 className="h2">Get in touch</h2>
-          <p>Have a project in mind? Tell us what you’re looking to achieve and we’ll help you plan the next step.</p>
+          <h2 className="h2">{compact ? 'Get a free consultation' : 'Get in touch'}</h2>
+          <p>{compact ? 'Tell us what you’re working on and our team will help you plan the next step.' : 'Have a project in mind? Tell us what you’re looking to achieve and we’ll help you plan the next step.'}</p>
         </div>
         <div className="grid">
-          <div className="card-info reveal-left" data-vi="up" data-vi-speed="25">
+          {!compact && <div className="card-info reveal-left" data-vi="up" data-vi-speed="25">
             <div className="contact-home-card-head">
               <h3>We’re here to help</h3>
               <p>Reach out directly and our team will point you in the right direction.</p>
@@ -80,12 +80,13 @@ export default function Contact() {
                 </div>
               ))}
             </div>
-          </div>
+          </div>}
           <form onSubmit={handleSubmit} className="reveal-right">
             <div className="contact-home-form-head full">
               <span>Start a conversation</span>
               <h3>Tell us about your project</h3>
               <p>Share a few details and we’ll help you find the right solution.</p>
+              <a className="contact-home-whatsapp" href="https://wa.me/918448983343?text=Hi%20Blix%20Technologies%2C%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noreferrer">Prefer WhatsApp? Send an enquiry <span aria-hidden="true">↗</span></a>
             </div>
             <input
               type="text"
@@ -143,7 +144,7 @@ export default function Contact() {
             {error && <p className="full" role="alert" style={{ color: '#b42318', marginTop: 8 }}>{error}</p>}
           </form>
         </div>
-        <div className="contact-map-wrap reveal">
+        {!compact && <div className="contact-map-wrap reveal">
           <iframe
             className="contact-map"
             title="Blix Technologies office location"
@@ -155,7 +156,7 @@ export default function Contact() {
           <a className="contact-map-link" href="https://maps.app.goo.gl/UUCY7FeMWDv5mVbQ7" target="_blank" rel="noreferrer">
             Open location in Google Maps ↗
           </a>
-        </div>
+        </div>}
       </div>
     </section>
   )
