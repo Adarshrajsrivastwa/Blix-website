@@ -34,7 +34,7 @@ export default function ServiceDetail() {
   ]
 
   return (
-    <main id="top">
+    <main id="top" className="service-detail-page">
       <SEO
         title={`${svc.title} | Blix Technologies`}
         description={svc.text}

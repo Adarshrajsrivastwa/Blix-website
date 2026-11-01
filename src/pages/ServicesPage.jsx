@@ -182,7 +182,7 @@ export default function ServicesPage() {
   ]
 
   return (
-    <main id="top">
+    <main id="top" className="services-page">
       <SEO
         title="Digital Marketing Services | SEO, SMM, Web & App Development"
         description="Explore Blix Technologies' services: digital marketing, SEO, social media, real estate marketing, online reputation management, personal branding, web and mobile app development, and custom software — Noida, India."

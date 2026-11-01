@@ -10,6 +10,12 @@ import AcademyPage from './pages/AcademyPage.jsx'
 import ServicesPage from './pages/ServicesPage.jsx'
 import ServiceDetail from './pages/ServiceDetail.jsx'
 import DigitalMarketingPage from './pages/DigitalMarketingPage.jsx'
+import SEOPage from './pages/SEOPage.jsx'
+import SocialMediaPage from './pages/SocialMediaPage.jsx'
+import PersonalBrandingPage from './pages/PersonalBrandingPage.jsx'
+import WebDevelopmentPage from './pages/WebDevelopmentPage.jsx'
+import MobileAppPage from './pages/MobileAppPage.jsx'
+import SoftwareDevelopmentPage from './pages/SoftwareDevelopmentPage.jsx'
 import BlogPage from './pages/BlogPage.jsx'
 import PortfolioPage from './pages/PortfolioPage.jsx'
 import CaseStudyPage from './pages/CaseStudyPage.jsx'
@@ -161,6 +167,12 @@ export default function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
+        <Route path="/services/seo" element={<SEOPage />} />
+        <Route path="/services/social-media" element={<SocialMediaPage />} />
+        <Route path="/services/personal-branding" element={<PersonalBrandingPage />} />
+        <Route path="/services/web-development" element={<WebDevelopmentPage />} />
+        <Route path="/services/app-development" element={<MobileAppPage />} />
+        <Route path="/services/software-development" element={<SoftwareDevelopmentPage />} />
         <Route path="/services/:slug" element={<ServiceDetail />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/portfolio" element={<PortfolioPage />} />
