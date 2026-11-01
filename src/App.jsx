@@ -80,12 +80,34 @@ function PageMotion() {
       const revealSelector = '.reveal,.reveal-left,.reveal-right,.reveal-zoom,.reveal-flip,.reveal-blur,.reveal-slide'
       const allTargets = gsap.utils.toArray(revealSelector)
       const isHome = pathname === '/'
+      const isServicePage = pathname.startsWith('/services') || pathname.startsWith('/online-reputation-management')
+      const serviceMotionSelector = [
+        '.dm-redesign .dm-new-hero-copy > *',
+        '.dm-redesign .dm-new-hero-image',
+        '.dm-redesign .dm-new-service-grid > *',
+        '.dm-redesign .seo-basics-grid > *',
+        '.dm-redesign .seo-steps > *',
+        '.dm-redesign .mobile-app-strengths > *',
+        '.dm-redesign .mobile-app-process-grid > *',
+        '.dm-redesign .mobile-app-industry-grid > *',
+        '.dm-redesign .webdev-process-grid > *',
+        '.dm-redesign .software-process-grid > *',
+        '.dm-redesign .dm-industries-list > *',
+        '.orm-page .orm-benefit-grid > *',
+        '.orm-page .orm-work-grid > *',
+        '.orm-page .orm-platform-list > *',
+        '.orm-page .orm-process-grid > *',
+        '.orm-page .orm-industry-grid > *',
+        '.services-page .tile',
+        '.service-detail-page .sd-card',
+      ].join(',')
+      const serviceTargets = isServicePage ? gsap.utils.toArray(serviceMotionSelector) : []
       const staggerGroups = isHome ? gsap.utils.toArray('.reveal-stagger') : []
       const staggeredTargets = new Set(staggerGroups.flatMap((group) => Array.from(group.querySelectorAll(revealSelector))))
       const targets = isHome ? allTargets.filter((element) => !staggeredTargets.has(element)) : allTargets
       const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       if (prefersReducedMotion) {
-        gsap.set([...allTargets, ...gsap.utils.toArray('.hero-copy > *, .hero-visual-wrap')], { autoAlpha: 1, clearProps: 'transform' })
+        gsap.set([...allTargets, ...serviceTargets, ...gsap.utils.toArray('.hero-copy > *, .hero-visual-wrap')], { autoAlpha: 1, clearProps: 'transform' })
         return
       }
       targets.forEach((element, index) => {
@@ -104,6 +126,24 @@ function PageMotion() {
           ease: 'power3.out',
           clearProps: 'transform',
           scrollTrigger: { trigger: element, start: 'top 88%', once: true },
+        })
+      })
+
+      serviceTargets.forEach((element, index) => {
+        if (element.matches(revealSelector)) return
+        gsap.fromTo(element, {
+          autoAlpha: 0,
+          y: 24,
+          scale: 0.985,
+        }, {
+          autoAlpha: 1,
+          y: 0,
+          scale: 1,
+          duration: 0.68,
+          delay: (index % 4) * 0.06,
+          ease: 'power3.out',
+          clearProps: 'transform',
+          scrollTrigger: { trigger: element, start: 'top 90%', once: true },
         })
       })
 

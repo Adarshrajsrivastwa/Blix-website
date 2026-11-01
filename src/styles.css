@@ -5955,6 +5955,20 @@ main#top.digital-marketing-page .dm-services{padding-top:12px!important}
 .mobile-app-why-heading p{max-width:760px;margin:12px auto 0;color:#5e697b;font-size:13px;line-height:1.75}
 .mobile-app-strengths{width:100%;max-width:1080px;margin-inline:auto}
 @media(max-width:650px){.mobile-app-why-grid{gap:18px}.mobile-app-why-heading h2{font-size:34px}.mobile-app-why-heading p{font-size:12px}}
+.mobile-app-industry-detail-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mobile-app-industry-detail-grid article{min-height:128px;padding:16px}
+.mobile-app-industry-detail-grid h3{margin-top:9px;font-size:13px}
+.mobile-app-industry-detail-grid article p{margin-top:6px;padding-right:5px;color:#697487;font-size:10px;line-height:1.55}
+.mobile-app-process{padding:42px 0;background:#f6f7fb}
+.mobile-app-process-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mobile-app-process-grid article{min-height:145px}
+.mobile-app-process-grid article>span{color:#ed1688;font-size:9px;font-weight:850;letter-spacing:.1em}
+.mobile-app-process-grid h3{margin-top:12px;color:#2e3191;font-size:13px;line-height:1.35}
+.mobile-app-process-grid p{margin-top:6px;color:#697487;font-size:10px;line-height:1.6}
+.mobile-app-faq{padding:42px 0;background:#f6f7fb}
+@media(max-width:850px){.mobile-app-industry-detail-grid,.mobile-app-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.mobile-app-process,.mobile-app-faq{padding:30px 0}.mobile-app-industry-detail-grid,.mobile-app-process-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mobile-app-industry-detail-grid article{min-height:116px;padding:12px}.mobile-app-process-grid article{min-height:145px;padding:13px}}
+@media(max-width:390px){.mobile-app-industry-detail-grid,.mobile-app-process-grid{grid-template-columns:minmax(0,1fr)}.mobile-app-process-grid article{min-height:0}}
 /* Software development page */
 .software-redesign h2,.software-redesign h3{color:#2e3191}.software-hero-image>img{object-position:center 44%}.software-hero-card{position:absolute;right:15px;bottom:15px;display:grid;gap:7px;padding:14px 17px;border:1px solid rgba(255,255,255,.9);border-radius:8px;background:rgba(255,255,255,.95);box-shadow:0 12px 30px rgba(20,31,66,.12)}.software-hero-card>span{color:#7b8495;font-size:8px;font-weight:800;letter-spacing:.12em}.software-hero-card>b{color:#2e3191;font-size:15px;line-height:1.25}.software-intro-image>img{object-position:center 45%}
 .software-services{padding:42px 0;background:#f6f7fb}.software-services .dm-new-service-card{min-height:205px}
@@ -6289,3 +6303,35 @@ main.service-detail-page .sd-hero{align-items:center}
 @media(max-width:900px){main.dm-redesign .wrap{width:min(100% - 40px,1160px);padding-inline:20px}main.service-detail-page .sd-grid{grid-template-columns:minmax(0,1fr) minmax(230px,.65fr);gap:22px}}
 @media(max-width:680px){main.dm-redesign .wrap{width:min(100% - 32px,1160px);padding-inline:16px}main.dm-redesign .dm-new-section-head{margin-bottom:18px}main.dm-redesign .dm-new-section-head h2{font-size:clamp(30px,8vw,38px)}main.dm-redesign .dm-new-section-head>p{font-size:12px}main.dm-redesign .dm-new-service-grid,main.dm-redesign .seo-basics-grid,main.dm-redesign .seo-steps,main.dm-redesign .webdev-process-grid,main.dm-redesign .software-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}main.service-detail-page .sd-grid{grid-template-columns:minmax(0,1fr)}main.services-page .sd-head h1{font-size:clamp(34px,9vw,48px)}}
 @media(max-width:420px){main.dm-redesign .dm-new-service-grid,main.dm-redesign .seo-basics-grid,main.dm-redesign .seo-steps,main.dm-redesign .webdev-process-grid,main.dm-redesign .software-process-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Shared service-page visual refresh and interaction polish. */
+main.dm-redesign .dm-new-hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 88% 14%,rgba(237,22,136,.075),transparent 34%),linear-gradient(180deg,#f5f6fc 0%,#fff 100%)}
+main.dm-redesign .dm-new-hero::before{position:absolute;z-index:-1;top:12%;left:-110px;width:240px;height:240px;border:1px solid rgba(46,49,145,.1);border-radius:50%;box-shadow:0 0 0 24px rgba(46,49,145,.025),0 0 0 52px rgba(237,22,136,.02);content:""}
+main.dm-redesign .dm-new-hero h1{text-wrap:balance}
+main.dm-redesign .dm-new-hero-image{border:1px solid rgba(46,49,145,.08);box-shadow:0 24px 60px rgba(27,36,78,.12);transition:box-shadow .35s ease,transform .35s ease}
+main.dm-redesign .dm-new-hero-image:hover{transform:translateY(-4px);box-shadow:0 30px 70px rgba(27,36,78,.17)}
+main.dm-redesign .dm-new-hero-image>img,main.dm-redesign .dm-new-intro-image>img,main.dm-redesign .dm-new-growth-image>img,main.dm-redesign .dm-new-why-image>img{transition:transform .65s cubic-bezier(.2,.75,.25,1)}
+main.dm-redesign .dm-new-hero-image:hover>img,main.dm-redesign .dm-new-intro-image:hover>img,main.dm-redesign .dm-new-growth-image:hover>img,main.dm-redesign .dm-new-why-image:hover>img{transform:scale(1.035)}
+main.dm-redesign .dm-new-service-card{position:relative;overflow:hidden;border-radius:12px;box-shadow:0 8px 24px rgba(25,35,78,.045);transition:transform .28s cubic-bezier(.2,.75,.25,1),border-color .25s ease,box-shadow .28s ease}
+main.dm-redesign .dm-new-service-card::after{position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,#ed1688,#2e3191);content:"";transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+main.dm-redesign .dm-new-service-card:hover,main.dm-redesign .dm-new-service-card:focus-within{transform:translateY(-5px);border-color:#c9cbed;box-shadow:0 18px 38px rgba(31,42,92,.11)}
+main.dm-redesign .dm-new-service-card:hover::after,main.dm-redesign .dm-new-service-card:focus-within::after{transform:scaleX(1)}
+main.dm-redesign .dm-new-section-head{margin-bottom:28px}
+main.dm-redesign .dm-new-section-head h2{position:relative}
+main.dm-redesign .dm-new-section-head h2::after{display:block;width:38px;height:3px;margin:14px auto 0;border-radius:3px;background:#ed1688;content:""}
+main.dm-redesign .dm-new-cta{position:relative;overflow:hidden}
+main.dm-redesign .dm-new-cta::after{position:absolute;right:-90px;bottom:-180px;width:340px;height:340px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 26px rgba(255,255,255,.04),0 0 0 58px rgba(255,255,255,.03);content:"";pointer-events:none}
+main.dm-redesign .dm-new-cta-inner{position:relative;z-index:1}
+main.dm-redesign .dm-new-cta-link{transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+main.dm-redesign .dm-new-cta-link:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(10,15,45,.18)}
+main.dm-redesign .dm-new-cta-link span{transition:transform .2s ease}
+main.dm-redesign .dm-new-cta-link:hover span{transform:translate(3px,-2px)}
+main.dm-redesign .dm-pink-link:focus-visible,main.dm-redesign .dm-new-cta-link:focus-visible{outline:3px solid rgba(237,22,136,.35);outline-offset:4px;border-radius:5px}
+.orm-page .orm-work-grid article,.orm-page .orm-benefit-grid article,.orm-page .orm-platform-list article,.orm-page .orm-process-grid article,.orm-page .orm-industry-grid article{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.orm-page .orm-work-grid article:hover,.orm-page .orm-benefit-grid article:hover,.orm-page .orm-platform-list article:hover,.orm-page .orm-process-grid article:hover,.orm-page .orm-industry-grid article:hover{transform:translateY(-3px);border-color:#c8ccec;box-shadow:0 12px 28px rgba(31,42,92,.08)}
+.orm-page .orm-button,.services-page .tile,.service-detail-page .sd-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.orm-page .orm-button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(237,22,136,.2)}
+.services-page .tile:hover,.service-detail-page .sd-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(31,42,92,.12)}
+.mobile-app-process-grid article,.mobile-app-industry-detail-grid article{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.mobile-app-process-grid article:hover,.mobile-app-industry-detail-grid article:hover{transform:translateY(-3px);border-color:#c9cbed;box-shadow:0 12px 28px rgba(31,42,92,.08)}
+@media(prefers-reduced-motion:reduce){main.dm-redesign .dm-new-hero-image,main.dm-redesign .dm-new-service-card,.orm-page .orm-work-grid article,.orm-page .orm-benefit-grid article,.orm-page .orm-platform-list article,.orm-page .orm-process-grid article,.orm-page .orm-industry-grid article,.mobile-app-process-grid article,.mobile-app-industry-detail-grid article,.services-page .tile,.service-detail-page .sd-card{transition:none!important;transform:none!important}main.dm-redesign .dm-new-hero-image>img,main.dm-redesign .dm-new-intro-image>img,main.dm-redesign .dm-new-growth-image>img,main.dm-redesign .dm-new-why-image>img{transition:none!important}}

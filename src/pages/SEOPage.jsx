@@ -2,44 +2,55 @@ import { Link } from 'react-router-dom'
 import SEO from '../components/SEO.jsx'
 
 const seoServices = [
-  ['01', 'Keyword research & strategy', 'Find the relevant, high-intent searches your customers use, then prioritize opportunities by intent, competition, and business value.'],
-  ['02', 'Technical SEO', 'Improve site speed, crawlability, indexing, mobile experience, and structured data so search engines can access your site.'],
-  ['03', 'On-page SEO', 'Strengthen page relevance with useful content, clear headings, metadata, internal links, and a better visitor experience.'],
-  ['04', 'Local SEO', 'Help nearby customers discover your business with local search optimization, Google Business Profile support, and citations.'],
-  ['05', 'Link building', 'Build authority through relevant, high-quality links and outreach that supports sustainable search visibility.'],
-  ['06', 'Off-page SEO', 'Grow trust beyond your website through brand mentions, content outreach, and a consistent search presence.'],
+  ['01', 'Keyword research', 'Find the terms potential customers use to search for your products and services. We prioritize relevance, competition, search intent, and business value.'],
+  ['02', 'On-page SEO', 'Improve page titles, meta descriptions, headings, images, content, and internal links so pages are useful to visitors and easier for search engines to understand.'],
+  ['03', 'Technical SEO', 'Review site speed, mobile usability, indexing, broken links, sitemaps, and other technical issues that may affect search performance.'],
+  ['04', 'Local SEO', 'Improve location-based visibility with local keywords, Google Business Profile support, accurate business details, and local listings.'],
+  ['05', 'Off-page SEO & link building', 'Support your website’s credibility through relevant backlinks, brand mentions, and content outreach focused on quality.'],
+  ['06', 'SEO content writing', 'Create and improve website pages, blogs, and service content with relevant keywords used naturally to answer customer questions.'],
 ]
 
 const steps = [
-  ['01', 'Discover', 'Learn about your audience, goals, market, and the searches that matter to your business.'],
-  ['02', 'Analyze', 'Review your website health, current visibility, competitors, and opportunities for improvement.'],
-  ['03', 'Strategize', 'Set priorities, choose target searches, and build a practical roadmap for your site.'],
-  ['04', 'Optimize', 'Improve technical foundations, content, local visibility, and authority step by step.'],
-  ['05', 'Measure', 'Track rankings, organic traffic, engagement, and leads with clear reporting.'],
-  ['06', 'Adjust', 'Use performance data to refine the work and focus on what is producing progress.'],
+  ['01', 'Website audit', 'Check your website to find SEO issues and areas that need improvement.'],
+  ['02', 'Competitor research', 'Review competitors to understand the searches they target and how their websites perform.'],
+  ['03', 'Keyword planning', 'Select relevant keywords and decide which pages should target them.'],
+  ['04', 'SEO implementation', 'Work across content, technical, on-page, local SEO, and link building according to the project scope.'],
+  ['05', 'Performance monitoring', 'Track keyword visibility, organic traffic, and other relevant website metrics.'],
+  ['06', 'Regular updates', 'Review results and refine the work where needed to support better performance.'],
 ]
 
 const outcomes = [
-  'Improve rankings for relevant search terms',
-  'Attract more qualified organic visitors',
-  'Reach customers actively looking for your services',
-  'Strengthen website usability and technical health',
-  'Build lasting search visibility and brand trust',
-  'Understand progress through clear analytics',
+  'Improve visibility for relevant Google searches',
+  'Bring more relevant visitors to your website',
+  'Reach people searching for your products or services',
+  'Create more opportunities for enquiries and sales',
+  'Build trust with useful content and a better user experience',
+  'Understand website performance through regular reporting',
+  'Reduce long-term dependence on paid advertising',
+]
+
+const reasons = [
+  ['Customized SEO plans', 'We prepare strategies around your business, website, goals, and audience.'],
+  ['Complete SEO services', 'Technical, on-page, off-page, local, and content SEO can be managed together.'],
+  ['Clear communication', 'Stay informed about the work, priorities, and progress.'],
+  ['Regular reporting', 'Get performance updates that help you understand the results and next steps.'],
+  ['Business-focused approach', 'We focus on relevant visitors and opportunities for enquiries, not rankings alone.'],
+  ['Long-term planning', 'SEO is ongoing work. We plan improvements to build your organic presence over time.'],
 ]
 
 export default function SEOPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign seo-redesign">
-      <SEO title="SEO Services in Noida | Blix Technologies" description="Improve search visibility, attract qualified organic traffic, and generate better leads with tailored SEO services from Blix Technologies." keywords="SEO services Noida, SEO company, local SEO, technical SEO, keyword research, Blix Technologies" />
+      <SEO title="SEO Services to Improve Your Business Visibility on Google" description="Improve your website’s Google visibility with Blix Technologies. Reach the right customers through keyword research, technical SEO, local SEO, content, and link building." keywords="SEO Services, SEO Company in Noida, local SEO, technical SEO, keyword research, SEO content writing" />
 
       <section className="dm-new-hero">
         <div className="wrap dm-new-hero-grid">
           <div className="dm-new-hero-copy">
             <span className="dm-new-eyebrow"><i /> SEO services · Noida, India</span>
-            <h1>SEO that understands <span>your business.</span></h1>
-            <p>Improve your visibility, reach the right audience, and turn more relevant searches into meaningful inquiries.</p>
-            <Link className="dm-pink-link" to="#contact">Talk with an SEO specialist <span aria-hidden="true">↗</span></Link>
+            <h1>SEO services to improve <span>your visibility on Google.</span></h1>
+            <p>Having a website is important, but people need to be able to find it. We help improve Google visibility, bring relevant visitors to your website, and create better opportunities for enquiries.</p>
+            <p>We first understand your business, services, audience, and competitors, then create an SEO plan around your goals.</p>
+            <Link className="dm-pink-link" to="/#contact">Talk with an SEO specialist <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image seo-hero-image">
             <img src="/blog-technical-seo.jpg" alt="Search performance and technical SEO analysis" fetchPriority="high" />
@@ -52,44 +63,50 @@ export default function SEOPage() {
         <div className="wrap dm-new-intro-grid">
           <div className="dm-new-intro-image seo-intro-image"><img src="/campaign-planning.png" alt="Team reviewing search strategy and customer needs" loading="lazy" /><span>STRATEGY BEFORE TACTICS <b>↗</b></span></div>
           <div className="dm-new-copy">
-            <span className="dm-new-eyebrow">SEO built around your goals</span>
-            <h2>More visibility. Better-fit visitors. Stronger leads.</h2>
-            <p>Every business wants to be easier to find, but it can be hard to know why a website is not performing as expected. We begin by understanding your goals, customers, and current search presence.</p>
-            <p>Then we build a focused SEO strategy to improve rankings, attract relevant visitors, and generate consistent inquiries. SEO is more than keywords: it brings together useful content, a healthy website, and a trusted presence across search.</p>
+            <span className="dm-new-eyebrow">SEO company in Noida, India</span>
+            <h2>Improve your website for search engines and people.</h2>
+            <p>Blix Technologies provides SEO services to businesses in Noida, Greater Noida, Delhi NCR, and across India. We work on your content, keywords, website speed, technical issues, and backlinks.</p>
+            <p>Our aim is to make your website more useful for visitors and easier for search engines to understand. We focus on relevant visitors who may be interested in your products or services—not keyword rankings alone.</p>
           </div>
         </div>
       </section>
 
       <section className="seo-basics">
         <div className="wrap">
-          <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">SEO, simply explained</span><h2>What is search engine<br /><span>optimization?</span></h2></div><p>SEO helps people discover your website when they search for products, services, or answers related to your business.</p></div>
+          <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">SEO, simply explained</span><h2>What is search engine<br /><span>optimization?</span></h2></div><p>SEO is the process of improving a website so it can appear higher in search engine results and help people discover your business.</p></div>
           <div className="seo-basics-grid">
-            <article><span>01</span><h3>Quality of traffic</h3><p>Reach people whose needs and interests align with the products or services you offer.</p></article>
-            <article><span>02</span><h3>Quantity of traffic</h3><p>Grow the number of relevant visitors who discover your pages through search results.</p></article>
-            <article><span>03</span><h3>Organic results</h3><p>Earn unpaid visibility in search results through useful content and a well-optimized website.</p></article>
+            <article><span>01</span><h3>Quality traffic</h3><p>Reach people interested in your products or services, creating a better opportunity for genuine enquiries.</p></article>
+            <article><span>02</span><h3>Organic traffic</h3><p>Help visitors discover your website through unpaid search results instead of paying for each click.</p></article>
+            <article><span>03</span><h3>Better visibility</h3><p>Appear for relevant searches so more people can discover your business and learn about your services.</p></article>
           </div>
         </div>
       </section>
 
       <section className="dm-new-services seo-services" id="seo-services">
         <div className="wrap">
-          <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO services</span><h2>Improve rankings.<br /><span>Get discovered.</span></h2></div><p>A connected mix of research, technical improvements, content, and authority building—prioritized for your business.</p></div>
-          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="#contact">Learn more <span aria-hidden="true">→</span></Link></article>)}</div>
+          <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO services</span><h2>Improve rankings.<br /><span>Reach the right people.</span></h2></div><p>We provide SEO solutions to improve your website and help your business reach more potential customers.</p></div>
+          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Discuss this service <span aria-hidden="true">→</span></Link></article>)}</div>
         </div>
       </section>
 
       <section className="seo-outcomes">
         <div className="wrap seo-outcomes-grid">
-          <div><span className="dm-new-eyebrow">Why professional SEO matters</span><h2>Build a search presence that keeps working.</h2><p>Customers search, compare, and make decisions online. A focused SEO strategy helps your business show up for relevant searches, build trust, and create a stronger foundation for long-term growth.</p><p>We use search research, competitor insights, and performance tracking to replace guesswork with informed decisions.</p></div>
-          <div className="seo-outcome-list"><h3>How SEO helps your business grow</h3>{outcomes.map((outcome, index) => <div key={outcome}><span>0{index + 1}</span><p>{outcome}</p><b aria-hidden="true">✓</b></div>)}</div>
+          <div><span className="dm-new-eyebrow">How SEO can help your business</span><h2>Build visibility and make it easier to get discovered.</h2><p>A good SEO strategy can help your business reach people searching for your services and improve the experience visitors have on your website.</p><p>SEO is a continuous process. Results depend on competition, website condition, content quality, and regular optimization.</p></div>
+          <div className="seo-outcome-list"><h3>What a focused SEO plan can support</h3>{outcomes.map((outcome, index) => <div key={outcome}><span>0{index + 1}</span><p>{outcome}</p><b aria-hidden="true">✓</b></div>)}</div>
         </div>
       </section>
 
       <section className="seo-process">
-        <div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO process</span><h2>Research. Improve.<br /><span>Keep growing.</span></h2></div><p>Clear stages make it easier to see what we are working on, what we are learning, and what comes next.</p></div><div className="seo-steps">{steps.map(([number, title, text]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div></div>
+        <div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO working process</span><h2>Understand. Optimize.<br /><span>Review and improve.</span></h2></div><p>A straightforward process helps us organize the work and keep your SEO plan aligned with your requirements.</p></div><div className="seo-steps">{steps.map(([number, title, text]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div></div>
       </section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to increase organic visibility?</span><h2>Let’s help the right customers find you.</h2><p>Connect with our SEO team for a free consultation and a strategy focused on your audience, website, and goals.</p></div><Link className="dm-new-cta-link" to="#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="seo-basics seo-why">
+        <div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Why choose Blix Technologies?</span><h2>SEO shaped around<br /><span>your actual business.</span></h2></div><p>We focus on your requirements and your website instead of repeating the same plan for every client.</p></div>
+          <div className="seo-basics-grid">{reasons.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
+        </div>
+      </section>
+
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Get started with SEO services</span><h2>Help the right customers find your business.</h2><p>Share your website and business requirements with us. We’ll review your needs and suggest a suitable SEO plan.</p></div><Link className="dm-new-cta-link" to="/#contact">Contact Blix Technologies <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }
