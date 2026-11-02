@@ -2,13 +2,13 @@ import { Link } from 'react-router-dom'
 import SEO from '../components/SEO.jsx'
 
 const work = [
-  ['01', 'Google review management', 'Monitor new Google reviews, organize customer feedback, and plan clear, professional responses that show customers you are listening.'],
-  ['02', 'Negative review management', 'Understand the concern, prepare an appropriate response, and identify recurring issues. We focus on addressing genuine feedback, never hiding it.'],
-  ['03', 'Online brand monitoring', 'Track business name mentions, public comments, customer feedback, and relevant competitor reviews across selected platforms.'],
-  ['04', 'Social media reputation', 'Monitor comments and mentions, respond to public queries, and keep customer communication consistent across your social pages.'],
-  ['05', 'Google Business Profile management', 'Keep business details, hours, services, and profile information accurate while staying aware of review activity.'],
-  ['06', 'Reputation improvement', 'Review customer feedback, invite authentic reviews, and improve how your brand communicates with customers online.'],
-  ['07', 'Competitor review analysis', 'Study publicly available reviews to understand common customer expectations, recurring concerns, and opportunities to improve.'],
+  ['01', 'Google Review Management', 'Google reviews are often one of the first things people check when searching for a business. We help monitor and manage reviews on your Google Business Profile.', ['Checking new Google reviews', 'Responding to customer reviews', 'Managing customer feedback', 'Identifying negative reviews', 'Planning review responses', 'Monitoring review activity']],
+  ['02', 'Negative Review Management', 'Negative reviews can affect your business image, especially when customers do not receive a response. We help manage negative feedback in a professional manner.', ['Checking negative reviews', 'Understanding customer complaints', 'Writing suitable review responses', 'Monitoring customer feedback', 'Identifying common problems', 'Suggesting ways to improve customer experience'], 'We believe every genuine complaint deserves proper attention. Our focus is on resolving concerns, not hiding customer feedback.'],
+  ['03', 'Online Brand Monitoring', 'Customers may talk about your business on Google, social media and other websites. We help you keep track of these conversations so you know what people are saying about your brand.', ['Business name monitoring', 'Brand mention tracking', 'Social media comment monitoring', 'Customer feedback tracking', 'Competitor review checking', 'Identifying reputation-related issues']],
+  ['04', 'Social Media Reputation Management', 'Your social media pages are places where customers ask questions, share feedback and discuss their experiences. We help manage these interactions professionally.', ['Monitoring social media comments', 'Managing customer feedback', 'Responding to public queries', 'Checking brand mentions', 'Monitoring negative comments', 'Maintaining professional communication']],
+  ['05', 'Google Business Profile Management', 'Your Google Business Profile helps customers find important information about your business. Incorrect contact details, outdated timings or incomplete information can create confusion.', ['Business name and contact details', 'Address and business hours', 'Business description', 'Services and business information', 'Profile updates', 'Customer review monitoring'], 'Our aim is to make sure customers can find correct and updated information about your business.'],
+  ['06', 'Online Reputation Improvement', 'Building a good online reputation takes time and regular effort. We focus on genuine customer experiences and professional communication to help your business build trust.', ['Online reputation checking', 'Customer feedback analysis', 'Review response management', 'Genuine review generation strategies', 'Brand communication improvement', 'Regular reputation monitoring']],
+  ['07', 'Competitor Review Analysis', 'Knowing what customers say about your competitors can help you understand what people expect from businesses in your industry. We study publicly available reviews and feedback.', ['Competitor review checking', 'Customer feedback analysis', 'Common complaint identification', 'Review rating comparison', 'Reputation improvement suggestions']],
 ]
 
 const reasons = [
@@ -16,7 +16,8 @@ const reasons = [
   ['Handle complaints professionally', 'A considered response can acknowledge a concern and show that your business takes feedback seriously.'],
   ['Learn from customer feedback', 'Review patterns can help you spot friction and identify improvements to the customer experience.'],
   ['Keep your brand informed', 'Monitoring helps you stay aware of reviews, comments, and public brand mentions.'],
-  ['Support more enquiries', 'A clear, credible online presence can give potential customers more confidence to contact you.'],
+  ['Stay updated about your brand', 'Keep track of what people are saying about your company across different websites and social media platforms.'],
+  ['Create more business opportunities', 'A good online image can encourage potential customers to trust your business and make an enquiry.'],
 ]
 
 const platforms = [
@@ -38,12 +39,14 @@ const process = [
 ]
 
 const industries = [
-  ['Real estate', 'Build buyer confidence with clear responses to project and service feedback.'],
-  ['Hospitals and clinics', 'Support respectful communication around patient feedback.'],
-  ['Hotels and restaurants', 'Stay on top of guest reviews, ratings, and service comments.'],
-  ['Education', 'Monitor student and parent feedback across relevant profiles.'],
-  ['E-commerce', 'Track product feedback, customer concerns, and brand mentions.'],
-  ['IT and professional services', 'Maintain a credible business image and respond to client feedback.'],
+  ['Real Estate Companies', 'Manage property-related reviews, customer complaints and feedback to build trust with potential buyers.'],
+  ['Hospitals & Clinics', 'Monitor patient reviews and maintain professional communication with patients.'],
+  ['Hotels & Restaurants', 'Manage customer ratings, food reviews and feedback across Google and other review platforms.'],
+  ['Educational Institutes', 'Keep track of student and parent feedback and maintain your institution’s online image.'],
+  ['E-commerce Businesses', 'Monitor product reviews, customer complaints and online brand mentions.'],
+  ['IT & Software Companies', 'Manage client feedback and maintain a professional business image.'],
+  ['Local Businesses', 'Improve your online presence and manage customer reviews on Google and other platforms.'],
+  ['Consultants & Professionals', 'Build trust and maintain a professional online identity.'],
 ]
 
 const faqs = [
@@ -71,11 +74,12 @@ export default function OnlineReputationPage() {
       <section className="orm-hero">
         <div className="wrap orm-hero-grid">
           <div className="orm-hero-copy">
-            <div className="orm-eyebrow"><i /> Online reputation management · Noida, India</div>
-            <h1>Your online reputation matters. <span>Let’s keep it positive.</span></h1>
-            <p>What do people see when they search for your business? We help you monitor reviews, manage customer feedback, and maintain a professional online image.</p>
-            <p>Whether you’re a small business or an established brand, we’ll help you take better care of what customers see and hear online.</p>
-            <Link className="orm-button" to="/contact">Get a free consultation <span aria-hidden="true">↗</span></Link>
+            <div className="orm-eyebrow"><i /> Online Reputation Management Services</div>
+            <h1>Your Online Reputation Matters. <span>Let’s Keep It Positive!</span></h1>
+            <p>What do people see when they search for your business on Google? Before choosing a company, many customers check its Google reviews, ratings and social media pages. A few negative reviews or unanswered complaints can make them think twice before contacting you.</p>
+            <p>At <strong>Blix Technologies</strong>, we help businesses manage their online reputation and maintain a good image across digital platforms. From managing Google reviews to monitoring customer feedback and brand mentions, we help you stay aware of what people are saying about your business.</p>
+            <p>Whether you own a small business, run a company or manage an established brand, we help you take better care of your online reputation.</p>
+            <Link className="orm-button" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="orm-hero-art" aria-label="Online reputation monitoring illustration">
             <div className="orm-art-orbit" />
@@ -88,51 +92,51 @@ export default function OnlineReputationPage() {
 
       <section className="orm-intro">
         <div className="wrap orm-intro-grid">
-          <div className="orm-intro-heading"><span className="orm-eyebrow">Online reputation management · Noida</span><h2>Customers look you up <span>before they reach out.</span></h2><div className="orm-intro-index"><b>01</b><i /> FIRST IMPRESSIONS HAPPEN ONLINE</div></div>
-          <div className="orm-intro-copy"><p>People often check Google reviews, ratings, and social media before choosing a company. Unanswered complaints or inaccurate business details can leave the wrong impression.</p><p>Blix Technologies helps businesses monitor online reviews, respond to feedback, and maintain a consistent brand presence across relevant platforms. We’re based in Noida and serve businesses across Greater Noida, Delhi NCR, and beyond.</p><p>Our focus is simple: help you understand what customers are saying and manage your online presence in a thoughtful, professional way.</p><Link to="#orm-services" className="orm-inline-link">See how we can help <span aria-hidden="true">↓</span></Link></div>
+          <div className="orm-intro-heading"><span className="orm-eyebrow">Online Reputation Management Company in Noida</span><h2>Customers look you up <span>before they reach out.</span></h2><div className="orm-intro-index"><b>01</b><i /> FIRST IMPRESSIONS HAPPEN ONLINE</div></div>
+          <div className="orm-intro-copy"><p>Your online reputation can influence a customer’s decision to work with you. Imagine a potential customer searching for your company on Google. They find your website, check your reviews and read comments from other customers. Based on what they see, they decide whether to contact you. This is why managing your online reviews and customer feedback is important.</p><p>At <strong>Blix Technologies</strong>, we help businesses keep track of their online reviews, respond to customer feedback and maintain a professional online image. We are based in Noida and provide online reputation management services to businesses across Noida, Greater Noida, Delhi NCR and other locations.</p><p>Our focus is simple: help you understand what customers are saying and manage your brand’s online presence in the right way.</p><Link to="#orm-services" className="orm-inline-link">See how we can help <span aria-hidden="true">↓</span></Link></div>
         </div>
       </section>
 
       <section className="orm-explainer">
         <div className="wrap orm-explainer-grid">
-          <div className="orm-explainer-heading"><span className="orm-eyebrow">What is ORM?</span><h2>Make customer feedback part of the conversation.</h2><p>Online Reputation Management helps you understand and manage how your business appears across the web.</p></div>
-          <div className="orm-explainer-card"><p>It means keeping track of what people say about your business and managing your brand’s image online. That can include checking Google reviews, responding to complaints, monitoring social comments, and keeping business information up to date.</p><div className="orm-three-actions"><article><span>01</span><b>Listen</b><small>Monitor what customers share.</small></article><article><span>02</span><b>Respond</b><small>Address feedback with care.</small></article><article><span>03</span><b>Improve</b><small>Learn from recurring themes.</small></article></div></div>
+          <div className="orm-explainer-heading"><span className="orm-eyebrow">What Is Online Reputation Management?</span><h2>Make customer feedback part of the conversation.</h2><p>Online Reputation Management, also known as ORM, means keeping track of what people say about your business on the internet and managing your brand’s image.</p></div>
+          <div className="orm-explainer-card"><p>It includes checking Google reviews, responding to customer complaints, monitoring social media comments and keeping your business information updated. For example, if a customer leaves a negative review on Google, ignoring it may create a poor impression on other people. A polite and helpful response can show that your business takes customer feedback seriously. At Blix Technologies, we help you manage these activities so your business maintains a professional and trustworthy online presence.</p><div className="orm-three-actions"><article><span>01</span><b>Listen</b><small>Monitor what customers share.</small></article><article><span>02</span><b>Respond</b><small>Address feedback with care.</small></article><article><span>03</span><b>Improve</b><small>Learn from recurring themes.</small></article></div></div>
         </div>
       </section>
 
       <section className="orm-benefits">
-        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Why reputation management matters</span><h2>Trust is built in the details.</h2></div><p>Reviews can influence a customer’s decision. A consistent process helps you understand feedback and respond with care.</p></div>
+        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Why Does Your Business Need Online Reputation Management?</span><h2>Trust is built in the details.</h2></div><p>People often read reviews before choosing a product, service or company. Your online reputation can influence whether they decide to contact you or choose a competitor.</p></div>
           <div className="orm-benefit-grid">{reasons.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
         </div>
       </section>
 
       <section className="orm-services" id="orm-services">
-        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Our ORM services</span><h2>Practical support for your online reputation.</h2></div><p>We focus on the review sources and customer conversations that matter to your business.</p></div>
-          <div className="orm-work-grid">{work.map(([number, title, text]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{text}</p></div><i aria-hidden="true">↗</i></article>)}</div>
+        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Our Online Reputation Management Services</span><h2>Practical support for your online reputation.</h2></div><p>We provide complete ORM solutions to help businesses manage online reviews, customer feedback and brand mentions.</p></div>
+          <div className="orm-work-grid">{work.map(([number, title, text, items, note]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{text}</p><ul>{items.map((item) => <li key={item}>{item}</li>)}</ul>{note && <p className="orm-service-note">{note}</p>}</div><i aria-hidden="true">↗</i></article>)}</div>
         </div>
       </section>
 
       <section className="orm-platforms">
-        <div className="wrap orm-platforms-grid"><div><span className="orm-eyebrow">Platforms we monitor</span><h2>Be present where customers are talking.</h2><p>We focus on the platforms that matter most to your customers and your industry.</p></div>
+        <div className="wrap orm-platforms-grid"><div><span className="orm-eyebrow">Platforms We Monitor</span><h2>Be present where customers are talking.</h2><p>Your business reputation is spread across different websites and social media platforms. Depending on your requirements, we monitor the platforms that matter most to your business and customers.</p></div>
           <div className="orm-platform-list">{platforms.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
         </div>
       </section>
 
       <section className="orm-process">
-        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">How we work</span><h2>A simple process, handled with care.</h2></div><p>We help you stay aware of customer feedback and keep responses organized.</p></div>
+        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">How We Manage Your Online Reputation</span><h2>A simple process, handled with care.</h2></div><p>We follow a simple process to understand your current online image and manage it properly.</p></div>
           <div className="orm-process-grid">{process.map(([title, text], index) => <article key={title}><span>STEP 0{index + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
         </div>
       </section>
 
       <section className="orm-industries">
-        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Who we support</span><h2>ORM for businesses that rely on trust.</h2></div><p>Our services can support businesses that want to maintain a strong, professional online image.</p></div>
+        <div className="wrap"><div className="orm-section-head"><div><span className="orm-eyebrow">Who Needs Online Reputation Management Services?</span><h2>ORM for businesses that rely on trust.</h2></div><p>ORM is useful for any business that wants to maintain a good online image and build customer trust.</p></div>
           <div className="orm-industry-grid">{industries.map(([title, text]) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
         </div>
       </section>
 
       <section className="orm-why">
-        <div className="wrap orm-why-inner"><div><span className="orm-eyebrow">Why Blix Technologies?</span><h2>Thoughtful management for long-term trust.</h2><p>We take time to understand your business and customers before recommending a plan. Our team helps you handle feedback professionally, stay informed about your public presence, and coordinate with other marketing activity when needed.</p></div>
-          <ul><li>Understand your business, customers, and industry</li><li>Take positive and negative feedback seriously</li><li>Monitor relevant platforms and brand mentions</li><li>Keep you updated on review activity and ongoing work</li><li>Focus on genuine feedback and long-term customer trust</li></ul>
+        <div className="wrap orm-why-inner"><div><span className="orm-eyebrow">Why Choose Blix Technologies for Online Reputation Management?</span><h2>Thoughtful management for long-term trust.</h2><p>People take time to trust a business. Your online reviews and brand image play an important role in building that trust. At <strong>Blix Technologies</strong>, we help businesses manage their online reputation with regular monitoring, professional communication and the right strategy. Here’s what you can expect from our team:</p></div>
+          <ul><li><strong>We Understand Your Business</strong><br />Before starting, we learn about your company, customers and industry.</li><li><strong>We Take Customer Feedback Seriously</strong><br />We help you handle positive and negative reviews with professional responses.</li><li><strong>We Keep Track of Your Online Presence</strong><br />We monitor relevant platforms to help you stay informed about customer feedback and brand mentions.</li><li><strong>We Offer Complete Digital Marketing Support</strong><br />Along with ORM, we also provide SEO, social media marketing, content writing and other digital marketing services.</li><li><strong>We Keep You Updated</strong><br />We share updates about our work and important changes in your online reputation.</li><li><strong>We Focus on Long-Term Trust</strong><br />Our goal is to help you build a good relationship with your customers through genuine feedback and better communication.</li></ul>
         </div>
       </section>
 
@@ -142,7 +146,7 @@ export default function OnlineReputationPage() {
         </div>
       </section>
 
-      <section className="orm-cta"><div className="wrap orm-cta-inner"><div><span className="orm-eyebrow">Your business reputation deserves better care</span><h2>Let’s build a stronger online reputation.</h2><p>Tell us what you’re seeing online. We’ll discuss your priorities and the right next steps for your business.</p></div><Link className="orm-button" to="/contact">Get a free consultation <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="orm-cta"><div className="wrap orm-cta-inner"><div><span className="orm-eyebrow">Your Business Reputation Deserves Better Care!</span><h2>Let’s build a stronger online reputation.</h2><p>What customers say about your business online can influence the decisions of future customers. Don’t ignore negative feedback or leave customer reviews unanswered. Take the right steps to manage your online presence.</p><p>At <strong>Blix Technologies</strong>, we help businesses monitor reviews, manage customer feedback and maintain a professional online image. Whether you need Google review management or complete online reputation management, our team is ready to help.</p><p><strong>Let’s work together to build a stronger online reputation for your business.</strong></p><p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="orm-button" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }
