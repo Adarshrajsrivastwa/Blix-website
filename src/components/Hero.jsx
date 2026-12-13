@@ -9,8 +9,6 @@ const focusAreas = [
 export default function Hero() {
   return (
     <section className="hero">
-      <div className="hero-glow" aria-hidden="true" />
-      <div className="hero-glow hero-glow-pink" aria-hidden="true" />
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <span className="pill2">

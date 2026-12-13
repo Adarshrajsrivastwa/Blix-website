@@ -99,7 +99,9 @@ export default function AboutPage() {
             <div className="about-services-grid">
               {services.map((service) => (
                 <div className="about-service-item" key={service.slug}>
-                  <div className="about-service-icon">{service.icon}</div>
+                  <div className="about-service-icon about-service-icon-img">
+                    <img src={service.image} alt="" loading="lazy" decoding="async" />
+                  </div>
                   <h3>{service.title}</h3>
                 </div>
               ))}
