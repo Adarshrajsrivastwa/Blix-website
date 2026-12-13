@@ -24,7 +24,9 @@ export default function Services() {
               style={{ textDecoration: 'none', color: 'inherit' }}
             >
               <div className="tile-head">
-                <div className="ic">{s.icon}</div>
+                <div className="ic ic-img">
+                  <img src={s.image} alt="" loading="lazy" decoding="async" />
+                </div>
                 <h3>{s.title}</h3>
               </div>
               <p>{s.text}</p>

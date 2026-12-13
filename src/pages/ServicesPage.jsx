@@ -8,6 +8,7 @@ const services = [
     aliases: ['web-designing'],
     cls: 't1',
     title: '360 Digital Marketing',
+    image: '/service-icons/digital-marketing.png',
     short: 'Every channel, one team — one consistent, measurable strategy.',
     text: 'SEO, paid ads, social media, content, email, and CRO — all orchestrated by one cohesive team. No silos, no inconsistent messaging, just a compounding digital growth engine built around your KPIs.',
     icon: (
@@ -26,6 +27,7 @@ const services = [
     slug: 'seo',
     cls: 't2',
     title: 'SEO Services',
+    image: '/service-icons/seo.png',
     short: 'Higher rankings, consistent organic traffic, and search visibility that converts.',
     text: 'Personalized SEO solutions that boost rankings and attract organic traffic with on-page, off-page, technical, and local SEO.',
     icon: (
@@ -45,6 +47,7 @@ const services = [
     aliases: ['social-media-marketing'],
     cls: 't3',
     title: 'Social Media Services',
+    image: '/service-icons/social-media.png',
     short: 'Content, community, and paid social — platforms that actually feed your pipeline.',
     text: 'Creative content, paid campaigns, and community management across Instagram, Facebook, LinkedIn, YouTube, and X.',
     icon: (
@@ -63,6 +66,7 @@ const services = [
     slug: 'real-estate-marketing',
     cls: 't4',
     title: 'Real Estate Marketing',
+    image: '/service-icons/real-estate-marketing.png',
     short: 'Property marketing that brings listings, projects, and local audiences together.',
     text: 'Reach property buyers and tenants with focused campaigns, listing content, local search, and clear lead follow-up.',
     icon: (
@@ -78,6 +82,7 @@ const services = [
     slug: 'orm',
     cls: 't5',
     title: 'Online Reputation Management',
+    image: '/service-icons/orm.png',
     short: 'Own page one of Google for your brand — and keep it clean.',
     text: 'Own page one of Google. Suppress negatives, amplify positives, and protect your brand search results.',
     icon: (
@@ -93,6 +98,7 @@ const services = [
     slug: 'personal-branding',
     cls: 't6',
     title: 'Personal Branding',
+    image: '/service-icons/personal-branding.png',
     short: 'Build a founder / executive brand that opens doors, not just profiles.',
     text: 'Founder and executive personal branding — narrative, content, and LinkedIn/YouTube engine that opens real doors.',
     icon: (
@@ -110,6 +116,7 @@ const services = [
     aliases: ['website-development'],
     cls: 't5',
     title: 'Web Development',
+    image: '/service-icons/web-development.png',
     short: 'Fast, mobile-first, conversion-focused websites that look premium and perform.',
     text: 'Fast, mobile-first websites built on WordPress, React/Next.js, or Shopify — tuned for conversions and speed.',
     icon: (
@@ -127,6 +134,7 @@ const services = [
     aliases: ['mobile-app-development'],
     cls: 't4',
     title: 'Mobile App Development',
+    image: '/service-icons/app-development.png',
     short: 'Android & iOS apps that feel premium, perform fast, and retain users.',
     text: 'Android and iOS apps — React Native or native — designed for real users, shipped on time and on budget.',
     icon: (
@@ -144,6 +152,7 @@ const services = [
     slug: 'software-development',
     cls: 't5',
     title: 'Software Development',
+    image: '/service-icons/software-development.png',
     short: 'Custom SaaS, internal tools, dashboards, and automation — built to spec.',
     text: 'Custom SaaS, internal tools, dashboards, APIs, and automation — real engineering, not glue scripts.',
     icon: (

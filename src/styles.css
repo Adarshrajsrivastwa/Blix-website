@@ -6427,3 +6427,49 @@ main.dm-redesign .dm-pink-link:focus-visible,main.dm-redesign .dm-new-cta-link:f
 @keyframes heroDrift{from{transform:scale(1)}to{transform:scale(1.045)}}
 .hero .btn span{display:inline-block;transition:transform .25s ease}
 .hero .btn:hover span{transform:translate(3px,-3px)}
+
+/* Homepage 3D service icons */
+main#top .services .tile .tile-head {
+  align-items: center !important;
+  gap: 16px !important;
+}
+main#top .services .tile .ic.ic-img {
+  width: 64px !important;
+  height: 64px !important;
+  min-width: 64px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(46, 49, 145, 0.1) !important;
+  box-shadow: 0 8px 20px rgba(46, 49, 145, 0.1) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+main#top .services .tile .ic.ic-img > img {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: cover !important;
+  transition: transform 0.28s ease !important;
+}
+main#top .services .tile:hover .ic.ic-img {
+  background: #ffffff !important;
+  border-color: rgba(46, 49, 145, 0.22) !important;
+  box-shadow: 0 12px 26px rgba(46, 49, 145, 0.16) !important;
+  transform: translateY(-2px) !important;
+}
+main#top .services .tile:hover .ic.ic-img > img {
+  transform: scale(1.06) !important;
+}
+@media (max-width: 700px) {
+  main#top .services .tile .ic.ic-img {
+    width: 56px !important;
+    height: 56px !important;
+    min-width: 56px !important;
+    border-radius: 14px !important;
+  }
+}
