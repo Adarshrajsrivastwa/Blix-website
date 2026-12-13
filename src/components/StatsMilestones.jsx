@@ -1,4 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
+import { gsap } from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+gsap.registerPlugin(ScrollTrigger)
 
 const statsData = [
   {
@@ -42,34 +46,7 @@ const statsData = [
   },
 ]
 
-function StatCounterItem({ stat, trigger }) {
-  const [count, setCount] = useState(0)
-
-  useEffect(() => {
-    if (!trigger) return
-    let start = 0
-    const end = stat.value
-    const duration = 1600
-    const frameRate = 1000 / 60
-    const totalFrames = Math.round(duration / frameRate)
-    let frame = 0
-
-    const timer = setInterval(() => {
-      frame++
-      const progress = frame / totalFrames
-      const ease = 1 - Math.pow(1 - progress, 3)
-      const current = Math.round(start + (end - start) * ease)
-      setCount(current)
-
-      if (frame >= totalFrames) {
-        clearInterval(timer)
-        setCount(end)
-      }
-    }, frameRate)
-
-    return () => clearInterval(timer)
-  }, [trigger, stat.value])
-
+function StatCounterItem({ stat, count }) {
   return (
     <div className="stats-strip-item">
       <div className="stats-strip-icon" aria-hidden="true">
@@ -88,24 +65,33 @@ function StatCounterItem({ stat, trigger }) {
 
 export default function StatsMilestones() {
   const sectionRef = useRef(null)
-  const [inView, setInView] = useState(false)
+  const [counts, setCounts] = useState(() => statsData.map(() => 0))
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = sectionRef.current
     if (!el) return undefined
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting) {
-          setInView(true)
-          observer.disconnect()
-        }
-      },
-      { threshold: 0.2 }
-    )
-
-    observer.observe(el)
-    return () => observer.disconnect()
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reduced) {
+      setCounts(statsData.map((stat) => stat.value))
+      return undefined
+    }
+    const state = { progress: 0 }
+    const context = gsap.context(() => {
+      gsap.to(state, {
+        progress: 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 82%',
+          end: 'center 58%',
+          scrub: 0.35,
+        },
+        onUpdate: () => {
+          setCounts(statsData.map((stat) => Math.round(stat.value * state.progress)))
+        },
+      })
+    }, el)
+    return () => context.revert()
   }, [])
 
   return (
@@ -114,7 +100,7 @@ export default function StatsMilestones() {
         <div className="stats-strip-bar">
           {statsData.map((stat, idx) => (
             <div key={stat.id} className="stats-strip-cell">
-              <StatCounterItem stat={stat} trigger={inView} />
+              <StatCounterItem stat={stat} count={counts[idx]} />
               {idx < statsData.length - 1 && <span className="stats-strip-divider" aria-hidden="true" />}
             </div>
           ))}
