@@ -48,7 +48,7 @@ export default function ServiceDetail() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://blixtechnologies.com/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://blixtechnologies.com/services' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://blixtechnologies.com/digital-marketing-services/' },
           { '@type': 'ListItem', position: 3, name: svc.title },
         ],
       },
@@ -70,7 +70,7 @@ export default function ServiceDetail() {
             <div className="bc reveal">
               <Link to="/">Home</Link>
               <span className="bc-sep">/</span>
-              <Link to="/services">Services</Link>
+              <Link to="/digital-marketing-services/">Services</Link>
               <span className="bc-sep">/</span>
               <span className="bc-current">{svc.title}</span>
             </div>
@@ -81,8 +81,7 @@ export default function ServiceDetail() {
               <h1 className="reveal">{heroTitle}</h1>
               <p className="reveal">{heroDescription}</p>
               <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }} className="reveal-zoom">
-                <Link to="#contact" className="btn btn-pink">Get a custom quote</Link>
-                <Link to="/services" className="btn btn-line">See all services</Link>
+                <Link to="/digital-marketing-services/" className="btn btn-line">See all services</Link>
               </div>
             </div>
             <div className="sd-art reveal-right" aria-hidden="true" data-vi="zoom">
@@ -118,7 +117,7 @@ export default function ServiceDetail() {
                 <p className="reveal">A prompt, respectful response that acknowledges the concern and offers a suitable next step can show readers that your business takes feedback seriously.</p>
                 <h3>Can you help us get more customer reviews?</h3>
                 <p className="reveal">We can help create a simple process for inviting genuine feedback from customers, while keeping requests fair and aligned with platform policies.</p>
-                <p className="reveal">Explore our <Link to="/services/seo">SEO services</Link> or <Link to="/services/social-media">social media marketing</Link> to support a stronger, consistent online presence.</p>
+                <p className="reveal">Explore our <Link to="/seo-services/">SEO services</Link> or <Link to="/social-media-marketing/">social media marketing</Link> to support a stronger, consistent online presence.</p>
               </>}
             </div>
 

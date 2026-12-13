@@ -41,7 +41,7 @@ const reasons = [
 export default function SEOPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign seo-redesign">
-      <SEO title="SEO Services to Improve Your Business Visibility on Google" description="Improve your website’s Google visibility with Blix Technologies. Reach the right customers through keyword research, technical SEO, local SEO, content, and link building." keywords="SEO Services, SEO Company in Noida, local SEO, technical SEO, keyword research, SEO content writing" />
+      <SEO title="SEO Services to Improve Your Business Visibility on Google" description="Improve your website’s Google visibility with Blix Technologies. Reach the right customers through keyword research, technical SEO, local SEO, content, and link building." keywords="SEO Services, SEO Company in Noida, local SEO, technical SEO, keyword research, SEO content writing" canonicalUrl="https://blixtechnologies.com/seo-services/" />
 
       <section className="dm-new-hero">
         <div className="wrap dm-new-hero-grid">
@@ -50,7 +50,6 @@ export default function SEOPage() {
             <h1>SEO services to improve <span>your visibility on Google.</span></h1>
             <p>Having a website is important, but people need to be able to find it. We help improve Google visibility, bring relevant visitors to your website, and create better opportunities for enquiries.</p>
             <p>We first understand your business, services, audience, and competitors, then create an SEO plan around your goals.</p>
-            <Link className="dm-pink-link" to="/#contact">Talk with an SEO specialist <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image seo-hero-image">
             <img src="/blog-technical-seo.jpg" alt="Search performance and technical SEO analysis" fetchPriority="high" />
@@ -85,7 +84,7 @@ export default function SEOPage() {
       <section className="dm-new-services seo-services" id="seo-services">
         <div className="wrap">
           <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our SEO services</span><h2>Improve rankings.<br /><span>Reach the right people.</span></h2></div><p>We provide SEO solutions to improve your website and help your business reach more potential customers.</p></div>
-          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Discuss this service <span aria-hidden="true">→</span></Link></article>)}</div>
+          <div className="dm-new-service-grid">{seoServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/contact-us/">Discuss this service <span aria-hidden="true">→</span></Link></article>)}</div>
         </div>
       </section>
 
@@ -106,7 +105,7 @@ export default function SEOPage() {
         </div>
       </section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Get started with SEO services</span><h2>Help the right customers find your business.</h2><p>Share your website and business requirements with us. We’ll review your needs and suggest a suitable SEO plan.</p></div><Link className="dm-new-cta-link" to="/#contact">Contact Blix Technologies <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Get started with SEO services</span><h2>Help the right customers find your business.</h2><p>Share your website and business requirements with us. We’ll review your needs and suggest a suitable SEO plan.</p></div><Link className="dm-new-cta-link" to="/contact-us/">Contact Blix Technologies <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

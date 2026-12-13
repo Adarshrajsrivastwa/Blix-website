@@ -14,7 +14,7 @@ const pillars = [
 export default function PersonalBrandingPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign personal-branding-page">
-      <SEO title="Personal Branding Services | Blix Technologies" description="Build a distinctive personal brand with a clear identity, strategic content, stronger digital visibility, and performance tracking from Blix Technologies." keywords="personal branding services, personal brand strategy, LinkedIn branding, professional brand, Blix Technologies" />
+      <SEO title="Personal Branding Services | Blix Technologies" description="Build a distinctive personal brand with a clear identity, strategic content, stronger digital visibility, and performance tracking from Blix Technologies." keywords="personal branding services, personal brand strategy, LinkedIn branding, professional brand, Blix Technologies" canonicalUrl="https://blixtechnologies.com/personal-branding/" />
 
       <section className="dm-new-hero pb-hero">
         <div className="wrap dm-new-hero-grid">
@@ -22,7 +22,6 @@ export default function PersonalBrandingPage() {
             <span className="dm-new-eyebrow"><i /> Personal branding · Blix Technologies</span>
             <h1>You’re the brand. <span>We’re the strategy behind it.</span></h1>
             <p>We craft powerful personal brands that showcase your identity, build trust, and leave a lasting impact.</p>
-            <Link className="dm-pink-link" to="#contact">Shape your personal brand <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image pb-hero-image"><img src={personalBrandingImage} alt="Personal branding services by Blix Technologies" fetchPriority="high" /><div className="pb-image-card"><span>YOUR IDENTITY, CLEARLY TOLD</span><b>Be known for<br />what makes you, you.</b></div></div>
         </div>
@@ -50,10 +49,10 @@ export default function PersonalBrandingPage() {
         <div className="wrap">
           <div><span className="dm-new-eyebrow">Explore connected services</span><h2>Build your brand across every touchpoint.</h2></div>
           <nav aria-label="Related marketing services">
-            <Link to="/services/seo">SEO services <span aria-hidden="true">↗</span></Link>
-            <Link to="/services/social-media">Social media marketing <span aria-hidden="true">↗</span></Link>
-            <Link to="/services/digital-marketing#dm-services">Content marketing <span aria-hidden="true">↗</span></Link>
-            <Link to="/services/social-media#social-services">LinkedIn marketing <span aria-hidden="true">↗</span></Link>
+            <Link to="/seo-services/">SEO services <span aria-hidden="true">↗</span></Link>
+            <Link to="/social-media-marketing/">Social media marketing <span aria-hidden="true">↗</span></Link>
+            <Link to="/digital-marketing-services/#dm-services">Content marketing <span aria-hidden="true">↗</span></Link>
+            <Link to="/social-media-marketing/#social-services">LinkedIn marketing <span aria-hidden="true">↗</span></Link>
           </nav>
         </div>
       </section>

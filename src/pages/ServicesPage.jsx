@@ -157,6 +157,18 @@ const services = [
   },
 ]
 
+export const serviceUrl = (slug) => ({
+  'digital-marketing': '/digital-marketing-services/',
+  seo: '/seo-services/',
+  'social-media': '/social-media-marketing/',
+  'real-estate-marketing': '/real-estate-marketing/',
+  orm: '/online-reputation-management/',
+  'personal-branding': '/personal-branding/',
+  'web-development': '/web-development-services/',
+  'app-development': '/mobile-app-development/',
+  'software-development': '/software-development/',
+}[slug] || `/services/${slug}`)
+
 export default function ServicesPage() {
   const servicesLd = [
     {
@@ -198,7 +210,7 @@ export default function ServicesPage() {
               <p className="reveal">Pick any service individually, or combine them into a 360° growth plan. Every engagement is run by real practitioners, with a single point of contact and transparent reporting.</p>
               <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }} className="reveal-zoom">
                 <Link to="#contact" className="btn btn-pink">Start with a free audit</Link>
-                <Link to="/about" className="btn btn-line">Meet the agency</Link>
+                <Link to="/about-us/" className="btn btn-line">Meet the agency</Link>
               </div>
             </div>
             <div className="sd-art reveal-right" aria-hidden="true" data-vi="up" data-vi-speed="30">
@@ -227,7 +239,7 @@ export default function ServicesPage() {
             {services.map((s) => (
               <Link
                 key={s.slug}
-                to={`/services/${s.slug}`}
+                to={serviceUrl(s.slug)}
                 className="tile reveal-flip"
                 style={{ textDecoration: 'none', color: 'inherit' }}
               >

@@ -9,19 +9,27 @@ const focusAreas = [
 export default function Hero() {
   return (
     <section className="hero">
+      <div className="hero-glow" aria-hidden="true" />
+      <div className="hero-glow hero-glow-pink" aria-hidden="true" />
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <span className="pill2">
             <i />AI digital marketing &amp; technology
           </span>
           <h1>
-            Good marketing starts with a clear direction.
+            <span className="hero-word">Good</span>
+            <span className="hero-word">marketing</span>
+            <span className="hero-word">starts</span>
+            <span className="hero-word">with</span>
+            <span className="hero-word">a</span>
+            <span className="hero-word hero-accent">clear</span>
+            <span className="hero-word hero-accent hero-last">direction.<i className="hero-underline" aria-hidden="true" /></span>
           </h1>
           <p className="lead">
             Blix brings strategy, creative work and technology together to help businesses build a stronger digital presence.
           </p>
           <div className="cta">
-            <Link to="/#contact" className="btn btn-pink">Talk to our team <span aria-hidden="true">↗</span></Link>
+            <Link to="/contact-us/" className="btn btn-pink">Talk to our team <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="hero-note"><span /> One team, from first conversation to ongoing improvement</div>
         </div>

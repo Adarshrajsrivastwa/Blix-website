@@ -60,8 +60,11 @@ export default function SEO({
   canonicalUrl,
 }) {
   const { pathname } = useLocation()
-  const canonical = canonicalUrl || `${SITE_URL}${pathname === '/' ? '' : pathname}`
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | AI Digital Marketing Agency in Noida`
+  const canonicalPath = !pathname || pathname === '/' ? '/' : (pathname.endsWith('/') ? pathname : `${pathname}/`)
+  const canonical = canonicalUrl || `${SITE_URL}${canonicalPath === '/' ? '/' : canonicalPath}`
+  const fullTitle = !title
+    ? `${SITE_NAME} | AI Digital Marketing Agency in Noida`
+    : /blix/i.test(title) ? title : `${title} | ${SITE_NAME}`
   const finalDesc =
     description ||
     'Blix Technologies is an AI-powered digital marketing agency in Noida offering SEO, SEM, SMM, web design, app development, and 360° marketing services.'

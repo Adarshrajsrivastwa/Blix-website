@@ -22,9 +22,10 @@ export default function AboutPage() {
   return (
     <main id="top" className="about-route">
       <SEO
-        title="About Us | Digital Marketing Agency in Noida"
-        description="Learn about Blix Technologies — a Noida-based AI digital marketing agency founded in 2019, serving brands across India, US, UK, Canada, UAE, Singapore, and Australia. Meet the team, vision, and story."
-        keywords="about Blix Technologies, digital marketing agency Noida, Blix Technologies story, AI marketing company India, Noida marketing agency"
+        title="About Blix Technologies | Digital Marketing Company Noida"
+        description="Discover Blix Technologies, a digital marketing and web development company in Noida helping businesses grow through innovative, data-driven digital solutions."
+        keywords="Digital Marketing Company in Noida"
+        canonicalUrl="https://blixtechnologies.com/about-us/"
         jsonLd={aboutLd}
       />
       <div className="page-head">

@@ -2,80 +2,80 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blixtechnologies.com/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/about</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/about-us/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/digital-marketing-services/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/digital-marketing</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://blixtechnologies.com/services/seo</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/seo-services/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/social-media</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/social-media-marketing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/personal-branding</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/personal-branding/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/web-development</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/web-development-services/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/orm</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/online-reputation-management/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/app-development</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/mobile-app-development/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/services/software-development</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/software-development/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/blog</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://blixtechnologies.com/real-estate-marketing/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blixtechnologies.com/academy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://blixtechnologies.com/academy</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://blixtechnologies.com/contact-us/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>

@@ -73,9 +73,10 @@ export default function Home() {
   return (
     <main id="top">
       <SEO
-        title="AI Digital Marketing Agency in Noida"
-        description="Blix Technologies is a leading AI digital marketing agency in Noida offering SEO, SEM, social media marketing, web design, mobile app development, and 360° growth solutions for brands."
-        keywords="digital marketing agency Noida, AI marketing company Noida, SEO services Noida, social media marketing agency, web development Noida, app development, Blix Technologies"
+        title="Digital Marketing Agency in Noida | Blix Technologies"
+        description="Blix Technologies is a leading digital marketing agency in Noida offering SEO, web development, social media marketing and PPC services to grow your business."
+        keywords="Digital Marketing Agency in Noida"
+        canonicalUrl="https://blixtechnologies.com/"
         jsonLd={homeLd}
       />
       <Hero />

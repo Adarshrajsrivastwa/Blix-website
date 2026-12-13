@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { services } from '../pages/ServicesPage.jsx'
+import { services, serviceUrl } from '../pages/ServicesPage.jsx'
 
 export default function Services() {
   return (
@@ -19,7 +19,7 @@ export default function Services() {
           {services.map((s) => (
             <Link
               key={s.slug}
-              to={`/services/${s.slug}`}
+              to={serviceUrl(s.slug)}
               className="tile reveal-flip"
               style={{ textDecoration: 'none', color: 'inherit' }}
             >

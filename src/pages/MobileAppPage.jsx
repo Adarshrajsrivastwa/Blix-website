@@ -57,6 +57,7 @@ export default function MobileAppPage() {
         title="Mobile App Development Services in Noida"
         description="Build a mobile app for your business with Blix Technologies. We develop custom Android, iOS, and cross-platform apps for businesses in Noida and beyond."
         keywords="mobile app development services, mobile app development company Noida, Android app development, iOS app development, cross-platform apps"
+        canonicalUrl="https://blixtechnologies.com/mobile-app-development/"
       />
 
       <section className="dm-new-hero">
@@ -66,7 +67,6 @@ export default function MobileAppPage() {
             <h1>Build a mobile app <span>for your business.</span></h1>
             <p>A mobile app can make it easier for customers to connect with your business, access your services, and complete everyday tasks.</p>
             <p>Blix Technologies works with startups, small businesses, and established companies to plan apps around their goals, budget, and audience.</p>
-            <Link className="dm-pink-link" to="/#contact">Discuss your app idea <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image mobile-app-hero-image"><img src="/blog-mobile-app-noida.jpg" alt="Mobile app interface displayed on a smartphone" fetchPriority="high" /><div className="mobile-app-hero-card"><span>IDEA · DESIGN · DEVELOPMENT</span><b>One tap closer<br />to what’s next.</b></div></div>
         </div>
@@ -79,7 +79,7 @@ export default function MobileAppPage() {
 
       <section className="dm-new-services mobile-app-services"><div className="wrap">
         <div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Our mobile app development services</span><h2>Choose the right build<br /><span>for your business.</span></h2></div><p>From design and engineering through testing, launch, and ongoing support, we shape the work around your app requirements.</p></div>
-        <div className="dm-new-service-grid">{appServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/#contact">Discuss this service <span aria-hidden="true">→</span></Link></article>)}</div>
+        <div className="dm-new-service-grid">{appServices.map(([number, title, text]) => <article className="dm-new-service-card" key={number}><div className="dm-new-card-top"><span>{number}</span><i aria-hidden="true">↗</i></div><h3>{title}</h3><p>{text}</p><Link className="dm-pink-link" to="/contact-us/">Discuss this service <span aria-hidden="true">→</span></Link></article>)}</div>
       </div></section>
 
       <section className="mobile-app-industries"><div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">Mobile apps for different industries</span><h2>Solutions shaped<br /><span>around your users.</span></h2></div><p>We work with businesses across industries and plan mobile app solutions according to their customers and day-to-day needs.</p></div><div className="mobile-app-industry-grid mobile-app-industry-detail-grid">{industries.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p><b aria-hidden="true">↗</b></article>)}</div></div></section>
@@ -93,7 +93,7 @@ export default function MobileAppPage() {
 
       <section className="software-faq mobile-app-faq"><div className="wrap software-faq-inner"><div><span className="dm-new-eyebrow">Frequently asked questions</span><h2>Mobile app development, clearly explained.</h2><p>Have an app idea? Here are answers to common project questions.</p></div><div className="software-faq-list">{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div></div></section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Let’s discuss your mobile app idea</span><h2>Start with the business need. We’ll help plan the app.</h2><p>Share your requirements with Blix Technologies. We’ll understand your goals and help you plan a mobile app solution that fits.</p></div><Link className="dm-new-cta-link" to="/#contact">Contact Blix Technologies <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Let’s discuss your mobile app idea</span><h2>Start with the business need. We’ll help plan the app.</h2><p>Share your requirements with Blix Technologies. We’ll understand your goals and help you plan a mobile app solution that fits.</p></div><Link className="dm-new-cta-link" to="/contact-us/">Contact Blix Technologies <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

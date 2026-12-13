@@ -67,18 +67,12 @@ const faqs = [
 export default function SocialMediaPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign social-redesign">
-      <SEO title="Social Media Marketing Services in Noida | Blix Technologies" description="Manage your social media pages, create engaging content and reach the right audience with Blix Technologies in Noida, Delhi NCR and beyond." keywords="social media marketing Noida, Facebook marketing, Instagram marketing, LinkedIn marketing, YouTube marketing, Blix Technologies" />
+      <SEO title="Social Media Marketing Services in Noida | Blix Technologies" description="Manage your social media pages, create engaging content and reach the right audience with Blix Technologies in Noida, Delhi NCR and beyond." keywords="social media marketing Noida, Facebook marketing, Instagram marketing, LinkedIn marketing, YouTube marketing, Blix Technologies" canonicalUrl="https://blixtechnologies.com/social-media-marketing/" />
 
       <section className="dm-new-hero"><div className="wrap dm-new-hero-grid">
-        <div className="dm-new-hero-copy"><span className="dm-new-eyebrow"><i /> Social Media Marketing Services</span><h1>Make Your Brand Visible. <span>Reach More Customers. Grow Your Business.</span></h1>
-          <p>Your customers are on social media. Your business should be there too!</p>
-          <p>Social media is a great way to tell people about your business, showcase your products and connect with potential customers. But simply creating an account and posting occasionally is not enough.</p>
-          <p>At <strong>Blix Technologies</strong>, we help businesses manage their social media pages, create engaging content and reach the right audience through social media marketing. From Instagram and Facebook to LinkedIn and YouTube, we help you build a professional online presence and promote your business.</p>
-          <p>Whether you want more followers, better engagement or new business enquiries, our team can help you plan and manage your social media activities.</p>
-          <Link className="dm-pink-link" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link>
-        </div>
+        <div className="dm-new-hero-copy"><span className="dm-new-eyebrow"><i /> Social Media Marketing Services</span><h1>Make Your Brand Visible.<br /><span>Reach More Customers.<br />Grow Your Business.</span></h1></div>
         <div className="dm-new-hero-image social-hero-image"><img src="/studio-session.png" alt="Creative team collaborating on social media content" fetchPriority="high" /><div className="social-hero-card"><span>CONTENT · COMMUNITY · CAMPAIGNS</span><b>Let’s make your business<br />stand out on social media!</b><i>↗</i></div></div>
-      </div></section>
+      </div><div className="wrap social-hero-details"><p className="social-hero-lead">Your customers are on social media. Your business should be there too!</p><p>Social media is a great way to tell people about your business, showcase your products and connect with potential customers. But simply creating an account and posting occasionally is not enough.</p><p>At <strong>Blix Technologies</strong>, we help businesses manage their social media pages, create engaging content and reach the right audience through social media marketing. From Instagram and Facebook to LinkedIn and YouTube, we help you build a professional online presence and promote your business.</p><p>Whether you want more followers, better engagement or new business enquiries, our team can help you plan and manage your social media activities.</p></div></section>
 
       <section className="dm-new-intro"><div className="wrap dm-new-intro-grid">
         <div className="dm-new-intro-image social-intro-image"><img src="/home-team-strategy.png" alt="Team planning a social media campaign" loading="lazy" /><span>BUILT FOR YOUR AUDIENCE <b>↗</b></span></div>
@@ -128,13 +122,13 @@ export default function SocialMediaPage() {
         <div className="dm-industries-list">{industries.map((industry) => <span key={industry}>{industry}</span>)}</div>
       </div></section>
 
-      <HomeFaq items={faqs.map(([q, a]) => ({ q, a }))} description="Answers to common questions about social media marketing services, platforms, content and advertising." contactHref="/contact" />
+      <HomeFaq items={faqs.map(([q, a]) => ({ q, a }))} description="Answers to common questions about social media marketing services, platforms, content and advertising." contactHref="/contact-us/" />
 
       <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Let’s Grow Your Business on Social Media!</span><h2>Make sure more people get to know what you offer.</h2>
         <p>Your business has something valuable to offer. At <strong>Blix Technologies</strong>, we help businesses manage their social media pages, create attractive content and reach potential customers through the right marketing activities.</p>
         <p>Whether you need Instagram management, Facebook Ads, LinkedIn marketing or complete social media management, we are here to help.</p>
         <p><strong>Share your business requirements with us and let’s plan your social media growth.</strong></p>
-        <p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="dm-new-cta-link" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
+        <p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="dm-new-cta-link" to="/contact-us/">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

@@ -107,9 +107,10 @@ export default function AcademyPage() {
   return (
     <main id="top">
       <SEO
-        title="Digital Marketing + AI Academy | Blix Noida"
-        description="Join Blix Academy — a 12-week job-ready digital marketing + AI certification program in Noida (online). Cover SEO, Meta & Google Ads, social media, GA4, landing pages, and CRO. Live classes + portfolio + career support."
-        keywords="digital marketing course Noida, SEO training Delhi NCR, Google Ads course, Meta Ads certification, digital marketing academy India, AI marketing course, Blix Academy"
+        title="Digital Marketing Course in Noida | Blix Academy"
+        description="Join Blix Academy's practical digital marketing course in Noida. Learn SEO, Google Ads, Meta Ads, social media marketing and AI tools with expert mentors."
+        keywords="Digital Marketing Course in Noida"
+        canonicalUrl="https://blixtechnologies.com/academy/"
         jsonLd={acadLd}
       />
       <div className="page-head academy-head">

@@ -79,7 +79,6 @@ export default function OnlineReputationPage() {
             <p>What do people see when they search for your business on Google? Before choosing a company, many customers check its Google reviews, ratings and social media pages. A few negative reviews or unanswered complaints can make them think twice before contacting you.</p>
             <p>At <strong>Blix Technologies</strong>, we help businesses manage their online reputation and maintain a good image across digital platforms. From managing Google reviews to monitoring customer feedback and brand mentions, we help you stay aware of what people are saying about your business.</p>
             <p>Whether you own a small business, run a company or manage an established brand, we help you take better care of your online reputation.</p>
-            <Link className="orm-button" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="orm-hero-art" aria-label="Online reputation monitoring illustration">
             <div className="orm-art-orbit" />
@@ -146,7 +145,7 @@ export default function OnlineReputationPage() {
         </div>
       </section>
 
-      <section className="orm-cta"><div className="wrap orm-cta-inner"><div><span className="orm-eyebrow">Your Business Reputation Deserves Better Care!</span><h2>Let’s build a stronger online reputation.</h2><p>What customers say about your business online can influence the decisions of future customers. Don’t ignore negative feedback or leave customer reviews unanswered. Take the right steps to manage your online presence.</p><p>At <strong>Blix Technologies</strong>, we help businesses monitor reviews, manage customer feedback and maintain a professional online image. Whether you need Google review management or complete online reputation management, our team is ready to help.</p><p><strong>Let’s work together to build a stronger online reputation for your business.</strong></p><p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="orm-button" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="orm-cta"><div className="wrap orm-cta-inner"><div><span className="orm-eyebrow">Your Business Reputation Deserves Better Care!</span><h2>Let’s build a stronger online reputation.</h2><p>What customers say about your business online can influence the decisions of future customers. Don’t ignore negative feedback or leave customer reviews unanswered. Take the right steps to manage your online presence.</p><p>At <strong>Blix Technologies</strong>, we help businesses monitor reviews, manage customer feedback and maintain a professional online image. Whether you need Google review management or complete online reputation management, our team is ready to help.</p><p><strong>Let’s work together to build a stronger online reputation for your business.</strong></p><p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="orm-button" to="/contact-us/">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

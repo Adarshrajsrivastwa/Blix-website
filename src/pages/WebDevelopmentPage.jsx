@@ -22,7 +22,7 @@ const process = [
 export default function WebDevelopmentPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign webdev-redesign">
-      <SEO title="Web Design & Development | Blix Technologies" description="Blix Technologies designs and builds secure, responsive websites and web products with compelling user experiences and scalable technology." keywords="web design Noida, website development, web development company India, Shopify, WordPress, React development" />
+      <SEO title="Web Design & Development | Blix Technologies" description="Blix Technologies designs and builds secure, responsive websites and web products with compelling user experiences and scalable technology." keywords="web design Noida, website development, web development company India, Shopify, WordPress, React development" canonicalUrl="https://blixtechnologies.com/web-development-services/" />
 
       <section className="dm-new-hero">
         <div className="wrap dm-new-hero-grid">
@@ -30,7 +30,6 @@ export default function WebDevelopmentPage() {
             <span className="dm-new-eyebrow"><i /> Web design & development · Blix Technologies</span>
             <h1>Build a digital experience that <span>moves you forward.</span></h1>
             <p>We design and build industry-leading web products that bring value to your customers, delivered with compelling user experiences.</p>
-            <Link className="dm-pink-link" to="#contact">Discuss your website <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="dm-new-hero-image webdev-hero-image"><img src="/blog-web-development.jpg" alt="Modern website experience across digital devices" fetchPriority="high" /><div className="webdev-hero-card"><span>DESIGN · BUILD · GROW</span><b>Your brand’s best<br />digital home.</b></div></div>
         </div>
@@ -64,7 +63,7 @@ export default function WebDevelopmentPage() {
 
       <section className="webdev-process"><div className="wrap"><div className="dm-new-section-head"><div><span className="dm-new-eyebrow">From first conversation to launch</span><h2>A thoughtful process.<br /><span>A better website.</span></h2></div><p>We work collaboratively, keep decisions transparent, and guide your project through each stage.</p></div><div className="webdev-process-grid">{process.map(([number, title, text]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to build a website that works for you?</span><h2>Let’s create your next digital success.</h2><p>Connect with our web development experts for a free consultation and a site built around your customers and goals.</p></div><Link className="dm-new-cta-link" to="/#contact">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Ready to build a website that works for you?</span><h2>Let’s create your next digital success.</h2><p>Connect with our web development experts for a free consultation and a site built around your customers and goals.</p></div><Link className="dm-new-cta-link" to="/contact-us/">Get a free proposal <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

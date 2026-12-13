@@ -3,14 +3,14 @@ import SEO from '../components/SEO.jsx'
 import HomeFaq from '../components/HomeFaq.jsx'
 
 const services = [
-  ['01', 'Search Engine Optimization (SEO)', 'Want your website to appear on Google when people search for your services? Our SEO services help improve your website’s visibility in search results and bring relevant visitors to your website.', ['Keyword Research', 'On-Page SEO', 'Technical SEO', 'Off-Page SEO', 'Local SEO', 'Website Content Optimisation', 'Competitor Analysis', 'SEO Performance Monitoring'], '/services/seo', 'Explore SEO Services'],
+  ['01', 'Search Engine Optimization (SEO)', 'Want your website to appear on Google when people search for your services? Our SEO services help improve your website’s visibility in search results and bring relevant visitors to your website.', ['Keyword Research', 'On-Page SEO', 'Technical SEO', 'Off-Page SEO', 'Local SEO', 'Website Content Optimisation', 'Competitor Analysis', 'SEO Performance Monitoring'], '/seo-services/', 'Explore SEO Services'],
   ['02', 'Google Ads & PPC Management', 'Want to reach potential customers who are already searching for your products or services? We plan, run and manage campaigns based on your target audience and budget.', ['Google Search Ads', 'Display Ads', 'YouTube Ads', 'Remarketing Campaigns', 'Keyword Research', 'Ad Copywriting', 'Campaign Setup', 'Conversion Tracking', 'Campaign Optimisation'], '#contact', 'Explore Google Ads Services'],
-  ['03', 'Social Media Marketing', 'Social media gives your business an opportunity to connect with customers and build a recognisable brand. We manage your pages with regular content, creative designs and marketing campaigns.', ['Facebook Marketing', 'Instagram Marketing', 'LinkedIn Marketing', 'Social Media Strategy', 'Social Media Post Designing', 'Reels and Video Content', 'Content Calendar Planning', 'Social Media Advertising', 'Page Management'], '/services/social-media', 'Explore Social Media Marketing'],
+  ['03', 'Social Media Marketing', 'Social media gives your business an opportunity to connect with customers and build a recognisable brand. We manage your pages with regular content, creative designs and marketing campaigns.', ['Facebook Marketing', 'Instagram Marketing', 'LinkedIn Marketing', 'Social Media Strategy', 'Social Media Post Designing', 'Reels and Video Content', 'Content Calendar Planning', 'Social Media Advertising', 'Page Management'], '/social-media-marketing/', 'Explore Social Media Marketing'],
   ['04', 'Content Marketing & Writing', 'Good content helps customers understand your business and make better decisions. We create simple, informative and engaging content for websites, blogs and social platforms.', ['Website Content Writing', 'SEO Blog Writing', 'Service Page Content', 'Social Media Captions', 'Landing Page Content', 'Article Writing', 'Product Descriptions', 'Marketing Content'], '#contact', 'Explore Content Marketing'],
   ['05', 'Email Marketing', 'Email marketing helps you stay connected with existing customers and follow up with potential buyers. We create campaigns to share updates, promote services and build customer relationships.', ['Email Campaign Management', 'Promotional Emails', 'Newsletter Designing', 'Email Automation', 'Lead Follow-up Emails', 'Customer Engagement Campaigns', 'Email Performance Tracking'], '#contact', 'Discuss Email Marketing'],
-  ['06', 'Online Reputation Management (ORM)', 'What people say about your business online can influence their decision to work with you. We help monitor your brand image and maintain a positive online presence.', ['Online Review Monitoring', 'Customer Feedback Management', 'Review Response Strategy', 'Brand Mention Monitoring', 'Business Profile Management', 'Online Reputation Improvement'], '/services/orm', 'Explore Reputation Management'],
-  ['07', 'Personal Branding', 'A strong personal brand helps business owners, founders, CEOs, consultants and professionals build trust and connect with the right audience.', ['Personal Branding Strategy', 'LinkedIn Profile Optimisation', 'Professional Content Writing', 'LinkedIn Marketing', 'Social Media Management', 'Personal Branding Reels', 'Online Visibility Improvement'], '/services/personal-branding', 'Explore Personal Branding Services'],
-  ['08', 'Website Design & Development', 'Your website helps customers learn about your business, explore your services and contact you. We create sites that are easy to use, mobile-friendly and suitable for your needs.', ['Business Website Development', 'WordPress Website Development', 'E-commerce Website Development', 'Landing Page Designing', 'Website Redesign', 'Responsive Website Design', 'Website Speed Optimisation', 'Website Maintenance'], '/services/web-development', 'Explore Website Development Services'],
+  ['06', 'Online Reputation Management (ORM)', 'What people say about your business online can influence their decision to work with you. We help monitor your brand image and maintain a positive online presence.', ['Online Review Monitoring', 'Customer Feedback Management', 'Review Response Strategy', 'Brand Mention Monitoring', 'Business Profile Management', 'Online Reputation Improvement'], '/online-reputation-management/', 'Explore Reputation Management'],
+  ['07', 'Personal Branding', 'A strong personal brand helps business owners, founders, CEOs, consultants and professionals build trust and connect with the right audience.', ['Personal Branding Strategy', 'LinkedIn Profile Optimisation', 'Professional Content Writing', 'LinkedIn Marketing', 'Social Media Management', 'Personal Branding Reels', 'Online Visibility Improvement'], '/personal-branding/', 'Explore Personal Branding Services'],
+  ['08', 'Website Design & Development', 'Your website helps customers learn about your business, explore your services and contact you. We create sites that are easy to use, mobile-friendly and suitable for your needs.', ['Business Website Development', 'WordPress Website Development', 'E-commerce Website Development', 'Landing Page Designing', 'Website Redesign', 'Responsive Website Design', 'Website Speed Optimisation', 'Website Maintenance'], '/web-development-services/', 'Explore Website Development Services'],
 ]
 
 const benefits = [
@@ -56,19 +56,20 @@ const faqs = [
 export default function DigitalMarketingPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign digital-marketing-services-page">
-      <SEO title="360° Digital Marketing Services in Noida | Blix Technologies" description="Grow your business with tailored digital marketing from Blix Technologies in Noida: SEO, Google Ads, social media, content, email, reputation management, personal branding, and web development." keywords="360 digital marketing services, digital marketing agency Noida, SEO, Google Ads, social media marketing, Blix Technologies" />
+      <SEO title="Digital Marketing Services in Noida | Blix Technologies" description="Explore digital marketing services by Blix Technologies, including SEO, social media marketing, Google Ads, web development, graphic design and content writing." keywords="Digital Marketing Services in Noida" canonicalUrl="https://blixtechnologies.com/digital-marketing-services/" />
 
       <section className="dm-new-hero">
         <div className="wrap dm-new-hero-grid">
           <div className="dm-new-hero-copy">
             <span className="dm-new-eyebrow"><i /> 360° Digital Marketing Services</span>
             <h1>Grow Your Business with <span>the Right Digital Marketing Strategy</span></h1>
+          </div>
+          <div className="dm-new-hero-image"><img src="/studio-session.png" alt="Creative team collaborating on a digital marketing strategy" fetchPriority="high" /><div className="dm-hero-image-tag"><span>BLIX TECHNOLOGIES</span><b>Let’s take your business<br />to more customers.</b></div><span className="dm-hero-image-number">01 <i /> DIGITAL GROWTH</span></div>
+        </div>
+        <div className="wrap dm-hero-details">
             <p>Want more customers to find your business online? In today’s competitive market, having a website or social media page is not enough. You need the right marketing strategy to reach potential customers, build trust and grow your business.</p>
             <p>At <strong>Blix Technologies</strong>, we help businesses grow online with complete digital marketing services. From SEO and Google Ads to social media management, content writing and website development, we manage everything your business needs to build a strong online presence.</p>
             <p>Whether you run a startup, small business or an established company, we create marketing plans based on your business goals and budget.</p>
-            <Link className="dm-pink-link" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link>
-          </div>
-          <div className="dm-new-hero-image"><img src="/studio-session.png" alt="Creative team collaborating on a digital marketing strategy" fetchPriority="high" /><div className="dm-hero-image-tag"><span>BLIX TECHNOLOGIES</span><b>Let’s take your business<br />to more customers.</b></div><span className="dm-hero-image-number">01 <i /> DIGITAL GROWTH</span></div>
         </div>
       </section>
 
@@ -79,7 +80,7 @@ export default function DigitalMarketingPage() {
           <p>At Blix Technologies, we take time to understand your business before planning any marketing activity. We study your target audience, competitors and industry to find the right ways to promote your brand.</p>
           <p>Our team works on different digital marketing channels to improve your online visibility, attract potential customers and support business growth. Based in Noida, we provide digital marketing services to businesses across Delhi NCR, India and international markets.</p>
           <p>Whether you need more website traffic, business enquiries or better social media engagement, we help you choose the right marketing solutions.</p>
-          <Link className="dm-pink-link" to="/contact">Talk through your goals <span aria-hidden="true">↗</span></Link>
+          <Link className="dm-pink-link" to="/contact-us/">Talk through your goals <span aria-hidden="true">↗</span></Link>
         </div>
       </div></section>
 
@@ -125,9 +126,9 @@ export default function DigitalMarketingPage() {
         <div className="dm-new-growth-image"><img src="/studio-session.png" alt="Marketing team collaborating on campaign ideas for different industries" loading="lazy" /><div><span>BUILT AROUND YOUR BUSINESS</span><b>Useful strategy.<br />Made for your market.</b></div></div>
       </div></section>
 
-      <HomeFaq items={faqs.map(([q, a]) => ({ q, a }))} description="Answers to common questions about choosing and planning digital marketing services for your business." contactHref="/contact" />
+      <HomeFaq items={faqs.map(([q, a]) => ({ q, a }))} description="Answers to common questions about choosing and planning digital marketing services for your business." contactHref="/contact-us/" />
 
-      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Looking for the Right Digital Marketing Partner?</span><h2>Let’s find the right way to grow online.</h2><p>Growing a business online takes the right strategy, regular effort and a clear understanding of your customers. Whether you need SEO, Google Ads, social media marketing or complete digital marketing support, our team is ready to understand your requirements.</p><p><strong>Tell us about your business. Let’s discuss how we can help you grow online.</strong></p><p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="dm-new-cta-link" to="/contact">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
+      <section className="dm-new-cta"><div className="wrap dm-new-cta-inner"><div><span className="dm-new-eyebrow">Looking for the Right Digital Marketing Partner?</span><h2>Let’s find the right way to grow online.</h2><p>Growing a business online takes the right strategy, regular effort and a clear understanding of your customers. Whether you need SEO, Google Ads, social media marketing or complete digital marketing support, our team is ready to understand your requirements.</p><p><strong>Tell us about your business. Let’s discuss how we can help you grow online.</strong></p><p><strong>Blix Technologies Pvt. Ltd.</strong><br />Your Digital Growth Partner.</p></div><Link className="dm-new-cta-link" to="/contact-us/">Get a Free Consultation <span aria-hidden="true">↗</span></Link></div></section>
     </main>
   )
 }

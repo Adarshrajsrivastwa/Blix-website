@@ -149,9 +149,9 @@ export default function BlogPage() {
   return (
     <main id="top">
       <SEO
-        title="Explore Blix Technologies Blogs | PPC, SEO & Web Development"
-        description="Explore the latest Blix Technologies blogs on PPC management, technical SEO, online reputation management, web development, and digital growth."
-        keywords="PPC management, Google AI Overviews, social media marketing, technical SEO, digital marketing guide, Android app development, online reputation management, web development"
+        title="Digital Marketing Blog | SEO, AI & Marketing Tips – Blix"
+        description="Explore the Blix Technologies blog for expert SEO tips, digital marketing strategies, AI marketing insights, social media trends and business growth guides."
+        keywords="Digital Marketing Blog"
         jsonLd={blogLd}
       />
       <section className="sd-head">

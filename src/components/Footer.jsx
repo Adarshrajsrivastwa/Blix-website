@@ -1,11 +1,11 @@
 import AppLink from './AppLink.jsx'
 
 const company = [
-  { label: 'About us', to: '/about' },
-  { label: 'Our Services', to: '/services' },
+  { label: 'About us', to: '/about-us/' },
+  { label: 'Our Services', to: '/digital-marketing-services/' },
   { label: 'Blog', to: '/blog' },
-  { label: 'Career', to: '/#contact' },
-  { label: 'Academy', to: '/academy' },
+  { label: 'Career', to: '/contact-us/' },
+  { label: 'Academy', to: '/academy/' },
 ]
 
 const social = [
@@ -104,11 +104,11 @@ export default function Footer() {
       <div className="ft-legal-bar">
         <div className="wrap ft-legal">
           <span className="ft-legal-links">
-            <AppLink to="/#contact">Support</AppLink>
+            <AppLink to="/contact-us/">Support</AppLink>
             {' | '}
-            <AppLink to="/#contact">Privacy Policy</AppLink>
+            <AppLink to="/contact-us/">Privacy Policy</AppLink>
             {' | '}
-            <AppLink to="/#contact">Terms &amp; Condition</AppLink>
+            <AppLink to="/contact-us/">Terms &amp; Condition</AppLink>
           </span>
           <span className="ft-copy">Copyright © 2019-2026 Blix Technologies.</span>
         </div>

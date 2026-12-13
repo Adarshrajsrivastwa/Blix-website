@@ -46,11 +46,11 @@ const faqs = [
 export default function SoftwareDevelopmentPage() {
   return (
     <main id="top" className="digital-marketing-page dm-redesign software-redesign">
-      <SEO title="Software Development Services | Blix Technologies" description="Custom software, web and mobile applications, integrations, cloud solutions, and ongoing support built around your business." keywords="software development company, custom software, web applications, mobile applications, API integration, Blix Technologies" />
+      <SEO title="Software Development Services | Blix Technologies" description="Custom software, web and mobile applications, integrations, cloud solutions, and ongoing support built around your business." keywords="software development company, custom software, web applications, mobile applications, API integration, Blix Technologies" canonicalUrl="https://blixtechnologies.com/software-development/" />
 
       <section className="dm-new-hero">
         <div className="wrap dm-new-hero-grid">
-          <div className="dm-new-hero-copy"><span className="dm-new-eyebrow"><i /> Software development · Blix Technologies</span><h1>Software that fits <span>the way you work.</span></h1><p>Every business has different processes, customers, and challenges. We build software around how your business actually operates.</p><Link className="dm-pink-link" to="#contact">Talk about your software project <span aria-hidden="true">↗</span></Link></div>
+          <div className="dm-new-hero-copy"><span className="dm-new-eyebrow"><i /> Software development · Blix Technologies</span><h1>Software that fits <span>the way you work.</span></h1><p>Every business has different processes, customers, and challenges. We build software around how your business actually operates.</p></div>
           <div className="dm-new-hero-image software-hero-image"><img src="/blog-web-development.jpg" alt="Software product design and development" fetchPriority="high" /><div className="software-hero-card"><span>PLAN · BUILD · SUPPORT</span><b>Made for your<br />business reality.</b></div></div>
         </div>
       </section>

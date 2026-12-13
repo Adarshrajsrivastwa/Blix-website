@@ -45,7 +45,7 @@ export default function Approach() {
             <h2 id="approach-title">Our Approach to <span>Digital Growth</span></h2>
             <p>At Blix Technologies, we believe that successful digital growth starts with understanding your business, your audience, and your goals. We combine strategy, creativity, and technology to help businesses build a strong online presence and reach the right customers.</p>
             <p>Our approach brings together digital marketing, SEO, paid advertising, social media marketing, content creation, and technology solutions like website development, mobile apps, and software. We create a customised plan based on your business needs, execute it with a focused team, and continuously track results to ensure measurable growth.</p>
-            <Link className="approach-cta" to="/#contact">Let’s Discuss Your Growth Goals <span aria-hidden="true">→</span></Link>
+            <Link className="approach-cta" to="/contact-us/">Let’s Discuss Your Growth Goals <span aria-hidden="true">→</span></Link>
           </div>
           <div className="approach-visual" aria-label="Blix team working together on a digital growth strategy">
             <div className="approach-orbit" />
