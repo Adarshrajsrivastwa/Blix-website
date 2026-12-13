@@ -21,7 +21,7 @@ export default function Hero() {
             <span className="hero-word">with</span>
             <span className="hero-word">a</span>
             <span className="hero-word hero-accent">clear</span>
-            <span className="hero-word hero-accent hero-last">direction.<i className="hero-underline" aria-hidden="true" /></span>
+            <span className="hero-word hero-accent"><span className="hero-last">direction<i className="hero-underline" aria-hidden="true" /></span>.</span>
           </h1>
           <p className="lead">
             Blix brings strategy, creative work and technology together to help businesses build a stronger digital presence.
